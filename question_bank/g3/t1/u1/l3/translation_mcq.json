@@ -5,8 +5,1180 @@
   "unit": 1,
   "lesson": 3,
   "questionType": "translationMcq",
-  "updatedAt": "2026-11-28T18:07:09.955153Z",
+  "updatedAt": "2026-11-29T01:43:10.738342Z",
   "items": [
+    {
+      "id": "g3_t1_u1_q098",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Nadeen has ___ eyes.",
+        "question": "Nadeen has ___ eyes.",
+        "options": [
+          "short",
+          "curly",
+          "brown"
+        ],
+        "sourceText": "Nadeen has ___ eyes.",
+        "referenceTranslation": "brown",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 97
+      },
+      "answerData": {
+        "correct": "brown",
+        "correctText": "brown",
+        "correctSentence": "brown",
+        "correctWord": "brown",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "brown"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.248209Z",
+      "updatedAt": "2026-11-29T01:43:09.235911Z"
+    },
+    {
+      "id": "g3_t1_u1_q099",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Nader is tall. He isn't ___.",
+        "question": "Nader is tall. He isn't ___.",
+        "options": [
+          "short",
+          "straight",
+          "curly"
+        ],
+        "sourceText": "Nader is tall. He isn't ___.",
+        "referenceTranslation": "short",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 98
+      },
+      "answerData": {
+        "correct": "short",
+        "correctText": "short",
+        "correctSentence": "short",
+        "correctWord": "short",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "short"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.251838Z",
+      "updatedAt": "2026-11-29T01:43:09.235979Z"
+    },
+    {
+      "id": "g3_t1_u1_q100",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Laila has curly ___.",
+        "question": "Laila has curly ___.",
+        "options": [
+          "hair",
+          "nose",
+          "face"
+        ],
+        "sourceText": "Laila has curly ___.",
+        "referenceTranslation": "hair",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 99
+      },
+      "answerData": {
+        "correct": "hair",
+        "correctText": "hair",
+        "correctSentence": "hair",
+        "correctWord": "hair",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "hair"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.255609Z",
+      "updatedAt": "2026-11-29T01:43:09.236058Z"
+    },
+    {
+      "id": "g3_t1_u1_q101",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "I'm ___. I make my friends laugh.",
+        "question": "I'm ___. I make my friends laugh.",
+        "options": [
+          "shy",
+          "angry",
+          "funny"
+        ],
+        "sourceText": "I'm ___. I make my friends laugh.",
+        "referenceTranslation": "funny",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 100
+      },
+      "answerData": {
+        "correct": "funny",
+        "correctText": "funny",
+        "correctSentence": "funny",
+        "correctWord": "funny",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "funny"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.260171Z",
+      "updatedAt": "2026-11-29T01:43:09.236123Z"
+    },
+    {
+      "id": "g3_t1_u1_q102",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "She is ___. She helps her friends do their homework.",
+        "question": "She is ___. She helps her friends do their homework.",
+        "options": [
+          "loud",
+          "helpful",
+          "short"
+        ],
+        "sourceText": "She is ___. She helps her friends do their homework.",
+        "referenceTranslation": "helpful",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 101
+      },
+      "answerData": {
+        "correct": "helpful",
+        "correctText": "helpful",
+        "correctSentence": "helpful",
+        "correctWord": "helpful",
+        "correctIndex": 1,
+        "acceptedAnswers": [
+          "helpful"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.263538Z",
+      "updatedAt": "2026-11-29T01:43:09.236185Z"
+    },
+    {
+      "id": "g3_t1_u1_q103",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "He is ___. He says hello to everyone.",
+        "question": "He is ___. He says hello to everyone.",
+        "options": [
+          "friendly",
+          "straight",
+          "brown"
+        ],
+        "sourceText": "He is ___. He says hello to everyone.",
+        "referenceTranslation": "friendly",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 102
+      },
+      "answerData": {
+        "correct": "friendly",
+        "correctText": "friendly",
+        "correctSentence": "friendly",
+        "correctWord": "friendly",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "friendly"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.265979Z",
+      "updatedAt": "2026-11-29T01:43:09.236255Z"
+    },
+    {
+      "id": "g3_t1_u1_q108",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "My mother ___ very kind.",
+        "question": "My mother ___ very kind.",
+        "options": [
+          "am",
+          "are",
+          "is"
+        ],
+        "sourceText": "My mother ___ very kind.",
+        "referenceTranslation": "is",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 107
+      },
+      "answerData": {
+        "correct": "is",
+        "correctText": "is",
+        "correctSentence": "is",
+        "correctWord": "is",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "is"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.335708Z",
+      "updatedAt": "2026-11-29T01:43:09.236326Z"
+    },
+    {
+      "id": "g3_t1_u1_q109",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "I ___ Egyptian.",
+        "question": "I ___ Egyptian.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "sourceText": "I ___ Egyptian.",
+        "referenceTranslation": "am",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 108
+      },
+      "answerData": {
+        "correct": "am",
+        "correctText": "am",
+        "correctSentence": "am",
+        "correctWord": "am",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "am"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.341488Z",
+      "updatedAt": "2026-11-29T01:43:09.236435Z"
+    },
+    {
+      "id": "g3_t1_u1_q110",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "I ___ brown eyes.",
+        "question": "I ___ brown eyes.",
+        "options": [
+          "am",
+          "has",
+          "have"
+        ],
+        "sourceText": "I ___ brown eyes.",
+        "referenceTranslation": "have",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 109
+      },
+      "answerData": {
+        "correct": "have",
+        "correctText": "have",
+        "correctSentence": "have",
+        "correctWord": "have",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "have"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.347991Z",
+      "updatedAt": "2026-11-29T01:43:09.236498Z"
+    },
+    {
+      "id": "g3_t1_u1_q111",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "He ___ my brother.",
+        "question": "He ___ my brother.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "sourceText": "He ___ my brother.",
+        "referenceTranslation": "is",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 110
+      },
+      "answerData": {
+        "correct": "is",
+        "correctText": "is",
+        "correctSentence": "is",
+        "correctWord": "is",
+        "correctIndex": 1,
+        "acceptedAnswers": [
+          "is"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.352008Z",
+      "updatedAt": "2026-11-29T01:43:09.236558Z"
+    },
+    {
+      "id": "g3_t1_u1_q112",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "She ___ green eyes.",
+        "question": "She ___ green eyes.",
+        "options": [
+          "has",
+          "have",
+          "is"
+        ],
+        "sourceText": "She ___ green eyes.",
+        "referenceTranslation": "has",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 111
+      },
+      "answerData": {
+        "correct": "has",
+        "correctText": "has",
+        "correctSentence": "has",
+        "correctWord": "has",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "has"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.355193Z",
+      "updatedAt": "2026-11-29T01:43:09.236618Z"
+    },
+    {
+      "id": "g3_t1_u1_q113",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "We ___ in the classroom.",
+        "question": "We ___ in the classroom.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "sourceText": "We ___ in the classroom.",
+        "referenceTranslation": "are",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 112
+      },
+      "answerData": {
+        "correct": "are",
+        "correctText": "are",
+        "correctSentence": "are",
+        "correctWord": "are",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "are"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.360154Z",
+      "updatedAt": "2026-11-29T01:43:09.236678Z"
+    },
+    {
+      "id": "g3_t1_u1_q114",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "He ___ my dad.",
+        "question": "He ___ my dad.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "sourceText": "He ___ my dad.",
+        "referenceTranslation": "is",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 113
+      },
+      "answerData": {
+        "correct": "is",
+        "correctText": "is",
+        "correctSentence": "is",
+        "correctWord": "is",
+        "correctIndex": 1,
+        "acceptedAnswers": [
+          "is"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.365320Z",
+      "updatedAt": "2026-11-29T01:43:09.236740Z"
+    },
+    {
+      "id": "g3_t1_u1_q115",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "You ___ very kind.",
+        "question": "You ___ very kind.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "sourceText": "You ___ very kind.",
+        "referenceTranslation": "are",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 114
+      },
+      "answerData": {
+        "correct": "are",
+        "correctText": "are",
+        "correctSentence": "are",
+        "correctWord": "are",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "are"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.370818Z",
+      "updatedAt": "2026-11-29T01:43:09.236801Z"
+    },
+    {
+      "id": "g3_t1_u1_q116",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "She ___ my mom.",
+        "question": "She ___ my mom.",
+        "options": [
+          "is",
+          "am",
+          "are"
+        ],
+        "sourceText": "She ___ my mom.",
+        "referenceTranslation": "is",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 115
+      },
+      "answerData": {
+        "correct": "is",
+        "correctText": "is",
+        "correctSentence": "is",
+        "correctWord": "is",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "is"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.382046Z",
+      "updatedAt": "2026-11-29T01:43:09.236855Z"
+    },
+    {
+      "id": "g3_t1_u1_q117",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "They ___ my friends.",
+        "question": "They ___ my friends.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "sourceText": "They ___ my friends.",
+        "referenceTranslation": "are",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 116
+      },
+      "answerData": {
+        "correct": "are",
+        "correctText": "are",
+        "correctSentence": "are",
+        "correctWord": "are",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "are"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.387446Z",
+      "updatedAt": "2026-11-29T01:43:09.236912Z"
+    },
+    {
+      "id": "g3_t1_u1_q118",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "I ___ eight years old.",
+        "question": "I ___ eight years old.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "sourceText": "I ___ eight years old.",
+        "referenceTranslation": "am",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 117
+      },
+      "answerData": {
+        "correct": "am",
+        "correctText": "am",
+        "correctSentence": "am",
+        "correctWord": "am",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "am"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.392850Z",
+      "updatedAt": "2026-11-29T01:43:09.236980Z"
+    },
+    {
+      "id": "g3_t1_u1_q119",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "He ___ friendly.",
+        "question": "He ___ friendly.",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "sourceText": "He ___ friendly.",
+        "referenceTranslation": "is",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 118
+      },
+      "answerData": {
+        "correct": "is",
+        "correctText": "is",
+        "correctSentence": "is",
+        "correctWord": "is",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "is"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.415355Z",
+      "updatedAt": "2026-11-29T01:43:09.237049Z"
+    },
+    {
+      "id": "g3_t1_u1_q127",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "y n u f n",
+        "question": "y n u f n",
+        "words": [
+          "y",
+          "n",
+          "u",
+          "f",
+          "n"
+        ],
+        "sourceText": "y n u f n",
+        "referenceTranslation": "funny",
+        "grading": "automatic",
+        "translationMode": "exact",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "imagePath": "exam_media/images/f93b445c-35ff-4fd5-9351-13052d9fd350.jpg",
+        "imageUrl": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/exam_media/images/f93b445c-35ff-4fd5-9351-13052d9fd350.jpg",
+        "displayOrder": 126
+      },
+      "answerData": {
+        "correct": "funny",
+        "correctText": "funny",
+        "correctSentence": "funny",
+        "correctWord": "funny",
+        "acceptedAnswers": [
+          "funny"
+        ],
+        "translationMode": "exact"
+      },
+      "media": [
+        {
+          "id": "f93b445c-35ff-4fd5-9351-13052d9fd350",
+          "kind": "image",
+          "relativePath": "exam_media/images/f93b445c-35ff-4fd5-9351-13052d9fd350.jpg",
+          "url": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/exam_media/images/f93b445c-35ff-4fd5-9351-13052d9fd350.jpg",
+          "mimeType": "image/jpeg",
+          "name": "g3_t1_u1_q127.jpg",
+          "slotKey": "main"
+        }
+      ],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.453501Z",
+      "updatedAt": "2026-11-29T01:43:09.326732Z"
+    },
+    {
+      "id": "g3_t1_u1_q128",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "l a t l",
+        "question": "l a t l",
+        "words": [
+          "l",
+          "a",
+          "t",
+          "l"
+        ],
+        "sourceText": "l a t l",
+        "referenceTranslation": "tall",
+        "grading": "automatic",
+        "translationMode": "exact",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "imagePath": "exam_media/images/f1271ba0-9a02-47d1-a1af-13d03f1c89a2.jpg",
+        "imageUrl": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/exam_media/images/f1271ba0-9a02-47d1-a1af-13d03f1c89a2.jpg",
+        "displayOrder": 127
+      },
+      "answerData": {
+        "correct": "tall",
+        "correctText": "tall",
+        "correctSentence": "tall",
+        "correctWord": "tall",
+        "acceptedAnswers": [
+          "tall"
+        ],
+        "translationMode": "exact"
+      },
+      "media": [
+        {
+          "id": "f1271ba0-9a02-47d1-a1af-13d03f1c89a2",
+          "kind": "image",
+          "relativePath": "exam_media/images/f1271ba0-9a02-47d1-a1af-13d03f1c89a2.jpg",
+          "url": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/exam_media/images/f1271ba0-9a02-47d1-a1af-13d03f1c89a2.jpg",
+          "mimeType": "image/jpeg",
+          "name": "g3_t1_u1_q128.jpg",
+          "slotKey": "main"
+        }
+      ],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.455642Z",
+      "updatedAt": "2026-11-29T01:43:09.383031Z"
+    },
+    {
+      "id": "g3_t1_u1_q129",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "n w r b o",
+        "question": "n w r b o",
+        "words": [
+          "n",
+          "w",
+          "r",
+          "b",
+          "o"
+        ],
+        "sourceText": "n w r b o",
+        "referenceTranslation": "brown",
+        "grading": "automatic",
+        "translationMode": "exact",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "imagePath": "exam_media/images/88d9af1e-f2e0-4775-8537-37d9f63ca75e.jpg",
+        "imageUrl": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/exam_media/images/88d9af1e-f2e0-4775-8537-37d9f63ca75e.jpg",
+        "displayOrder": 128
+      },
+      "answerData": {
+        "correct": "brown",
+        "correctText": "brown",
+        "correctSentence": "brown",
+        "correctWord": "brown",
+        "acceptedAnswers": [
+          "brown"
+        ],
+        "translationMode": "exact"
+      },
+      "media": [
+        {
+          "id": "88d9af1e-f2e0-4775-8537-37d9f63ca75e",
+          "kind": "image",
+          "relativePath": "exam_media/images/88d9af1e-f2e0-4775-8537-37d9f63ca75e.jpg",
+          "url": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/exam_media/images/88d9af1e-f2e0-4775-8537-37d9f63ca75e.jpg",
+          "mimeType": "image/jpeg",
+          "name": "g3_t1_u1_q129.jpg",
+          "slotKey": "main"
+        }
+      ],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.458021Z",
+      "updatedAt": "2026-11-29T01:43:09.419451Z"
+    },
+    {
+      "id": "g3_t1_u1_q133",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Seif is ___. He always has a smile on his face.",
+        "question": "Seif is ___. He always has a smile on his face.",
+        "options": [
+          "late",
+          "angry",
+          "funny"
+        ],
+        "sourceText": "Seif is ___. He always has a smile on his face.",
+        "referenceTranslation": "funny",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 132
+      },
+      "answerData": {
+        "correct": "funny",
+        "correctText": "funny",
+        "correctSentence": "funny",
+        "correctWord": "funny",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "funny"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.466665Z",
+      "updatedAt": "2026-11-29T01:43:09.419752Z"
+    },
+    {
+      "id": "g3_t1_u1_q134",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "He is ___ and fit, so he is good at playing basketball.",
+        "question": "He is ___ and fit, so he is good at playing basketball.",
+        "options": [
+          "tall",
+          "short",
+          "lazy"
+        ],
+        "sourceText": "He is ___ and fit, so he is good at playing basketball.",
+        "referenceTranslation": "tall",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 133
+      },
+      "answerData": {
+        "correct": "tall",
+        "correctText": "tall",
+        "correctSentence": "tall",
+        "correctWord": "tall",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "tall"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.468705Z",
+      "updatedAt": "2026-11-29T01:43:09.419841Z"
+    },
+    {
+      "id": "g3_t1_u1_q135",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "She ___ very helpful.",
+        "question": "She ___ very helpful.",
+        "options": [
+          "am",
+          "are",
+          "is"
+        ],
+        "sourceText": "She ___ very helpful.",
+        "referenceTranslation": "is",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 134
+      },
+      "answerData": {
+        "correct": "is",
+        "correctText": "is",
+        "correctSentence": "is",
+        "correctWord": "is",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "is"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.470568Z",
+      "updatedAt": "2026-11-29T01:43:09.419902Z"
+    },
+    {
+      "id": "g3_t1_u1_q136",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "She is ___ when someone needs help.",
+        "question": "She is ___ when someone needs help.",
+        "options": [
+          "tall",
+          "short",
+          "helpful"
+        ],
+        "sourceText": "She is ___ when someone needs help.",
+        "referenceTranslation": "helpful",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 135
+      },
+      "answerData": {
+        "correct": "helpful",
+        "correctText": "helpful",
+        "correctSentence": "helpful",
+        "correctWord": "helpful",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "helpful"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.472529Z",
+      "updatedAt": "2026-11-29T01:43:09.419958Z"
+    },
+    {
+      "id": "g3_t1_u1_q137",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Lana ___ my best friend.",
+        "question": "Lana ___ my best friend.",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "sourceText": "Lana ___ my best friend.",
+        "referenceTranslation": "is",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 136
+      },
+      "answerData": {
+        "correct": "is",
+        "correctText": "is",
+        "correctSentence": "is",
+        "correctWord": "is",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "is"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.474452Z",
+      "updatedAt": "2026-11-29T01:43:09.420013Z"
+    },
+    {
+      "id": "g3_t1_u1_q138",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "I ___ a student.",
+        "question": "I ___ a student.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "sourceText": "I ___ a student.",
+        "referenceTranslation": "am",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 137
+      },
+      "answerData": {
+        "correct": "am",
+        "correctText": "am",
+        "correctSentence": "am",
+        "correctWord": "am",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "am"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.476704Z",
+      "updatedAt": "2026-11-29T01:43:09.420067Z"
+    },
     {
       "id": "g3_t1_u1_q181",
       "schemaVersion": 2,
@@ -438,7 +1610,1672 @@
       "active": true,
       "createdAt": "2026-11-28T17:59:45.178896Z",
       "updatedAt": "2026-11-28T18:07:09.572811Z"
+    },
+    {
+      "id": "g3_t1_u1_q205",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "applicableLessons": [
+        3,
+        4
+      ],
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "She has ___ hair.",
+        "question": "She has ___ hair.",
+        "wordBank": [
+          "laugh",
+          "watch",
+          "brush",
+          "straight"
+        ],
+        "sourceText": "She has ___ hair.",
+        "referenceTranslation": "straight",
+        "grading": "automatic",
+        "translationMode": "exact",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 204
+      },
+      "answerData": {
+        "correct": "straight",
+        "correctText": "straight",
+        "correctSentence": "straight",
+        "correctWord": "straight",
+        "acceptedAnswers": [
+          "straight"
+        ],
+        "translationMode": "exact"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.826665Z",
+      "updatedAt": "2026-11-29T01:43:09.788441Z"
+    },
+    {
+      "id": "g3_t1_u1_q206",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "applicableLessons": [
+        3,
+        4
+      ],
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "He makes his friends ___.",
+        "question": "He makes his friends ___.",
+        "wordBank": [
+          "laugh",
+          "watch",
+          "brush",
+          "straight"
+        ],
+        "sourceText": "He makes his friends ___.",
+        "referenceTranslation": "laugh",
+        "grading": "automatic",
+        "translationMode": "exact",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 205
+      },
+      "answerData": {
+        "correct": "laugh",
+        "correctText": "laugh",
+        "correctSentence": "laugh",
+        "correctWord": "laugh",
+        "acceptedAnswers": [
+          "laugh"
+        ],
+        "translationMode": "exact"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.833717Z",
+      "updatedAt": "2026-11-29T01:43:09.788501Z"
+    },
+    {
+      "id": "g3_t1_u1_q207",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "applicableLessons": [
+        3,
+        4
+      ],
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "I ___ my teeth in the morning.",
+        "question": "I ___ my teeth in the morning.",
+        "wordBank": [
+          "laugh",
+          "watch",
+          "brush",
+          "straight"
+        ],
+        "sourceText": "I ___ my teeth in the morning.",
+        "referenceTranslation": "brush",
+        "grading": "automatic",
+        "translationMode": "exact",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 206
+      },
+      "answerData": {
+        "correct": "brush",
+        "correctText": "brush",
+        "correctSentence": "brush",
+        "correctWord": "brush",
+        "acceptedAnswers": [
+          "brush"
+        ],
+        "translationMode": "exact"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.839043Z",
+      "updatedAt": "2026-11-29T01:43:09.788564Z"
+    },
+    {
+      "id": "g3_t1_u1_q208",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "applicableLessons": [
+        3,
+        4
+      ],
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "I ___ TV with my family.",
+        "question": "I ___ TV with my family.",
+        "wordBank": [
+          "laugh",
+          "watch",
+          "brush",
+          "straight"
+        ],
+        "sourceText": "I ___ TV with my family.",
+        "referenceTranslation": "watch",
+        "grading": "automatic",
+        "translationMode": "exact",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 207
+      },
+      "answerData": {
+        "correct": "watch",
+        "correctText": "watch",
+        "correctSentence": "watch",
+        "correctWord": "watch",
+        "acceptedAnswers": [
+          "watch"
+        ],
+        "translationMode": "exact"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.843156Z",
+      "updatedAt": "2026-11-29T01:43:09.788620Z"
+    },
+    {
+      "id": "g3_t1_u1_q231",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "He ___ my brother.",
+        "question": "He ___ my brother.",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "sourceText": "He ___ my brother.",
+        "referenceTranslation": "is",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 230
+      },
+      "answerData": {
+        "correct": "is",
+        "correctText": "is",
+        "correctSentence": "is",
+        "correctWord": "is",
+        "correctIndex": 1,
+        "acceptedAnswers": [
+          "is"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.892223Z",
+      "updatedAt": "2026-11-29T01:43:09.788679Z"
+    },
+    {
+      "id": "g3_t1_u1_q238",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "a r h i",
+        "question": "a r h i",
+        "words": [
+          "a",
+          "r",
+          "h",
+          "i"
+        ],
+        "sourceText": "a r h i",
+        "referenceTranslation": "hair",
+        "grading": "automatic",
+        "translationMode": "exact",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "imagePath": "exam_media/images/b4b99b9c-de71-4bed-b558-c1c718f153e7.jpg",
+        "imageUrl": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/exam_media/images/b4b99b9c-de71-4bed-b558-c1c718f153e7.jpg",
+        "displayOrder": 237
+      },
+      "answerData": {
+        "correct": "hair",
+        "correctText": "hair",
+        "correctSentence": "hair",
+        "correctWord": "hair",
+        "acceptedAnswers": [
+          "hair"
+        ],
+        "translationMode": "exact"
+      },
+      "media": [
+        {
+          "id": "b4b99b9c-de71-4bed-b558-c1c718f153e7",
+          "kind": "image",
+          "relativePath": "exam_media/images/b4b99b9c-de71-4bed-b558-c1c718f153e7.jpg",
+          "url": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/exam_media/images/b4b99b9c-de71-4bed-b558-c1c718f153e7.jpg",
+          "mimeType": "image/jpeg",
+          "name": "g3_t1_u1_q238.jpg",
+          "slotKey": "main"
+        }
+      ],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.906482Z",
+      "updatedAt": "2026-11-29T01:43:09.913759Z"
+    },
+    {
+      "id": "g3_t1_u1_q240",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "e l b u",
+        "question": "e l b u",
+        "words": [
+          "e",
+          "l",
+          "b",
+          "u"
+        ],
+        "sourceText": "e l b u",
+        "referenceTranslation": "blue",
+        "grading": "automatic",
+        "translationMode": "exact",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "imagePath": "exam_media/images/b26cfe6c-7224-44c9-90ba-37c0af31aacc.jpg",
+        "imageUrl": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/exam_media/images/b26cfe6c-7224-44c9-90ba-37c0af31aacc.jpg",
+        "displayOrder": 239
+      },
+      "answerData": {
+        "correct": "blue",
+        "correctText": "blue",
+        "correctSentence": "blue",
+        "correctWord": "blue",
+        "acceptedAnswers": [
+          "blue"
+        ],
+        "translationMode": "exact"
+      },
+      "media": [
+        {
+          "id": "b26cfe6c-7224-44c9-90ba-37c0af31aacc",
+          "kind": "image",
+          "relativePath": "exam_media/images/b26cfe6c-7224-44c9-90ba-37c0af31aacc.jpg",
+          "url": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/exam_media/images/b26cfe6c-7224-44c9-90ba-37c0af31aacc.jpg",
+          "mimeType": "image/jpeg",
+          "name": "g3_t1_u1_q240.jpg",
+          "slotKey": "main"
+        }
+      ],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.909902Z",
+      "updatedAt": "2026-11-29T01:43:10.085793Z"
+    },
+    {
+      "id": "g3_t1_u1_q241",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Samira has ___ black hair and brown eyes.",
+        "question": "Samira has ___ black hair and brown eyes.",
+        "passage": "This is my friend Samira. She is eight years old. She is very friendly, kind and funny. She always tells jokes and helps her friends. Samira has long black hair and brown eyes. Everyone likes to play with her.",
+        "options": [
+          "long",
+          "short",
+          "loud"
+        ],
+        "passageId": "samira",
+        "sourceText": "Samira has ___ black hair and brown eyes.",
+        "referenceTranslation": "long",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 240
+      },
+      "answerData": {
+        "correct": "long",
+        "correctText": "long",
+        "correctSentence": "long",
+        "correctWord": "long",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "long"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.911772Z",
+      "updatedAt": "2026-11-29T01:43:10.086080Z"
+    },
+    {
+      "id": "g3_t1_u1_q242",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "People like Samira because she is ___.",
+        "question": "People like Samira because she is ___.",
+        "passage": "This is my friend Samira. She is eight years old. She is very friendly, kind and funny. She always tells jokes and helps her friends. Samira has long black hair and brown eyes. Everyone likes to play with her.",
+        "options": [
+          "tall",
+          "long",
+          "kind"
+        ],
+        "passageId": "samira",
+        "sourceText": "People like Samira because she is ___.",
+        "referenceTranslation": "kind",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 241
+      },
+      "answerData": {
+        "correct": "kind",
+        "correctText": "kind",
+        "correctSentence": "kind",
+        "correctWord": "kind",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "kind"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.913636Z",
+      "updatedAt": "2026-11-29T01:43:10.086172Z"
+    },
+    {
+      "id": "g3_t1_u1_q254",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "He ___ brown hair.",
+        "question": "He ___ brown hair.",
+        "options": [
+          "have",
+          "has",
+          "is"
+        ],
+        "sourceText": "He ___ brown hair.",
+        "referenceTranslation": "has",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 253
+      },
+      "answerData": {
+        "correct": "has",
+        "correctText": "has",
+        "correctSentence": "has",
+        "correctWord": "has",
+        "correctIndex": 1,
+        "acceptedAnswers": [
+          "has"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.952986Z",
+      "updatedAt": "2026-11-29T01:43:10.087811Z"
+    },
+    {
+      "id": "g3_t1_u1_q255",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "He looks ___ after watching a sad movie.",
+        "question": "He looks ___ after watching a sad movie.",
+        "options": [
+          "excited",
+          "shy",
+          "sad"
+        ],
+        "sourceText": "He looks ___ after watching a sad movie.",
+        "referenceTranslation": "sad",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 254
+      },
+      "answerData": {
+        "correct": "sad",
+        "correctText": "sad",
+        "correctSentence": "sad",
+        "correctWord": "sad",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "sad"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.954916Z",
+      "updatedAt": "2026-11-29T01:43:10.087996Z"
+    },
+    {
+      "id": "g3_t1_u1_q261",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "n g a r y",
+        "question": "n g a r y",
+        "words": [
+          "n",
+          "g",
+          "a",
+          "r",
+          "y"
+        ],
+        "sourceText": "n g a r y",
+        "referenceTranslation": "angry",
+        "grading": "automatic",
+        "translationMode": "exact",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "imagePath": "exam_media/images/473c2b96-18f5-4929-8dfe-307b56a4c6e5.jpg",
+        "imageUrl": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/exam_media/images/473c2b96-18f5-4929-8dfe-307b56a4c6e5.jpg",
+        "displayOrder": 260
+      },
+      "answerData": {
+        "correct": "angry",
+        "correctText": "angry",
+        "correctSentence": "angry",
+        "correctWord": "angry",
+        "acceptedAnswers": [
+          "angry"
+        ],
+        "translationMode": "exact"
+      },
+      "media": [
+        {
+          "id": "473c2b96-18f5-4929-8dfe-307b56a4c6e5",
+          "kind": "image",
+          "relativePath": "exam_media/images/473c2b96-18f5-4929-8dfe-307b56a4c6e5.jpg",
+          "url": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/exam_media/images/473c2b96-18f5-4929-8dfe-307b56a4c6e5.jpg",
+          "mimeType": "image/jpeg",
+          "name": "g3_t1_u1_q261.jpg",
+          "slotKey": "main"
+        }
+      ],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.967455Z",
+      "updatedAt": "2026-11-29T01:43:10.201605Z"
+    },
+    {
+      "id": "g3_t1_u1_q263",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "i d n k",
+        "question": "i d n k",
+        "words": [
+          "i",
+          "d",
+          "n",
+          "k"
+        ],
+        "sourceText": "i d n k",
+        "referenceTranslation": "kind",
+        "grading": "automatic",
+        "translationMode": "exact",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "imagePath": "exam_media/images/feb30966-8f1c-430c-b89e-0151160f3b12.jpg",
+        "imageUrl": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/exam_media/images/feb30966-8f1c-430c-b89e-0151160f3b12.jpg",
+        "displayOrder": 262
+      },
+      "answerData": {
+        "correct": "kind",
+        "correctText": "kind",
+        "correctSentence": "kind",
+        "correctWord": "kind",
+        "acceptedAnswers": [
+          "kind"
+        ],
+        "translationMode": "exact"
+      },
+      "media": [
+        {
+          "id": "feb30966-8f1c-430c-b89e-0151160f3b12",
+          "kind": "image",
+          "relativePath": "exam_media/images/feb30966-8f1c-430c-b89e-0151160f3b12.jpg",
+          "url": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/exam_media/images/feb30966-8f1c-430c-b89e-0151160f3b12.jpg",
+          "mimeType": "image/jpeg",
+          "name": "g3_t1_u1_q263.jpg",
+          "slotKey": "main"
+        }
+      ],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.971369Z",
+      "updatedAt": "2026-11-29T01:43:10.480546Z"
+    },
+    {
+      "id": "g3_t1_u1_q280",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "She ___ my sister.",
+        "question": "She ___ my sister.",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "sourceText": "She ___ my sister.",
+        "referenceTranslation": "is",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 279
+      },
+      "answerData": {
+        "correct": "is",
+        "correctText": "is",
+        "correctSentence": "is",
+        "correctWord": "is",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "is"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.030694Z",
+      "updatedAt": "2026-11-29T01:43:10.481305Z"
+    },
+    {
+      "id": "g3_t1_u1_q282",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "He is ___. He doesn't talk much.",
+        "question": "He is ___. He doesn't talk much.",
+        "options": [
+          "shy",
+          "friendly",
+          "funny"
+        ],
+        "sourceText": "He is ___. He doesn't talk much.",
+        "referenceTranslation": "shy",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 281
+      },
+      "answerData": {
+        "correct": "shy",
+        "correctText": "shy",
+        "correctSentence": "shy",
+        "correctWord": "shy",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "shy"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.035136Z",
+      "updatedAt": "2026-11-29T01:43:10.481424Z"
+    },
+    {
+      "id": "g3_t1_u1_q299",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "My brother is ___. He is not short.",
+        "question": "My brother is ___. He is not short.",
+        "options": [
+          "tall",
+          "curly",
+          "straight"
+        ],
+        "sourceText": "My brother is ___. He is not short.",
+        "referenceTranslation": "tall",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 298
+      },
+      "answerData": {
+        "correct": "tall",
+        "correctText": "tall",
+        "correctSentence": "tall",
+        "correctWord": "tall",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "tall"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.063274Z",
+      "updatedAt": "2026-11-29T01:43:10.581644Z"
+    },
+    {
+      "id": "g3_t1_u1_q300",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "We ___ happy.",
+        "question": "We ___ happy.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "sourceText": "We ___ happy.",
+        "referenceTranslation": "are",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 299
+      },
+      "answerData": {
+        "correct": "are",
+        "correctText": "are",
+        "correctSentence": "are",
+        "correctWord": "are",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "are"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.064961Z",
+      "updatedAt": "2026-11-29T01:43:10.581699Z"
+    },
+    {
+      "id": "g3_t1_u1_q330",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the Arabic meaning of: long hair",
+        "question": "Choose the Arabic meaning of: long hair",
+        "options": [
+          "شعر طويل",
+          "شعر قصير",
+          "شعر مجعد"
+        ],
+        "sourceText": "Choose the Arabic meaning of: long hair",
+        "referenceTranslation": "شعر طويل",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 329
+      },
+      "answerData": {
+        "correct": "شعر طويل",
+        "correctText": "شعر طويل",
+        "correctSentence": "شعر طويل",
+        "correctWord": "شعر طويل",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "شعر طويل"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.113388Z",
+      "updatedAt": "2026-11-29T01:43:10.582978Z"
+    },
+    {
+      "id": "g3_t1_u1_q331",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the Arabic meaning of: short hair",
+        "question": "Choose the Arabic meaning of: short hair",
+        "options": [
+          "شعر مجعد",
+          "شعر قصير",
+          "شعر مستقيم"
+        ],
+        "sourceText": "Choose the Arabic meaning of: short hair",
+        "referenceTranslation": "شعر قصير",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 330
+      },
+      "answerData": {
+        "correct": "شعر قصير",
+        "correctText": "شعر قصير",
+        "correctSentence": "شعر قصير",
+        "correctWord": "شعر قصير",
+        "correctIndex": 1,
+        "acceptedAnswers": [
+          "شعر قصير"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.115331Z",
+      "updatedAt": "2026-11-29T01:43:10.583027Z"
+    },
+    {
+      "id": "g3_t1_u1_q332",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the Arabic meaning of: curly hair",
+        "question": "Choose the Arabic meaning of: curly hair",
+        "options": [
+          "شعر مستقيم",
+          "عيون بنية",
+          "شعر مجعد"
+        ],
+        "sourceText": "Choose the Arabic meaning of: curly hair",
+        "referenceTranslation": "شعر مجعد",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 331
+      },
+      "answerData": {
+        "correct": "شعر مجعد",
+        "correctText": "شعر مجعد",
+        "correctSentence": "شعر مجعد",
+        "correctWord": "شعر مجعد",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "شعر مجعد"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.117435Z",
+      "updatedAt": "2026-11-29T01:43:10.583080Z"
+    },
+    {
+      "id": "g3_t1_u1_q333",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the Arabic meaning of: straight hair",
+        "question": "Choose the Arabic meaning of: straight hair",
+        "options": [
+          "شعر مستقيم",
+          "عيون بنية",
+          "مرح"
+        ],
+        "sourceText": "Choose the Arabic meaning of: straight hair",
+        "referenceTranslation": "شعر مستقيم",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 332
+      },
+      "answerData": {
+        "correct": "شعر مستقيم",
+        "correctText": "شعر مستقيم",
+        "correctSentence": "شعر مستقيم",
+        "correctWord": "شعر مستقيم",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "شعر مستقيم"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.119344Z",
+      "updatedAt": "2026-11-29T01:43:10.583131Z"
+    },
+    {
+      "id": "g3_t1_u1_q334",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the Arabic meaning of: brown eyes",
+        "question": "Choose the Arabic meaning of: brown eyes",
+        "options": [
+          "مرح",
+          "عيون بنية",
+          "خجول"
+        ],
+        "sourceText": "Choose the Arabic meaning of: brown eyes",
+        "referenceTranslation": "عيون بنية",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 333
+      },
+      "answerData": {
+        "correct": "عيون بنية",
+        "correctText": "عيون بنية",
+        "correctSentence": "عيون بنية",
+        "correctWord": "عيون بنية",
+        "correctIndex": 1,
+        "acceptedAnswers": [
+          "عيون بنية"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.121229Z",
+      "updatedAt": "2026-11-29T01:43:10.583179Z"
+    },
+    {
+      "id": "g3_t1_u1_q335",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the Arabic meaning of: funny",
+        "question": "Choose the Arabic meaning of: funny",
+        "options": [
+          "خجول",
+          "ودود",
+          "مرح"
+        ],
+        "sourceText": "Choose the Arabic meaning of: funny",
+        "referenceTranslation": "مرح",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 334
+      },
+      "answerData": {
+        "correct": "مرح",
+        "correctText": "مرح",
+        "correctSentence": "مرح",
+        "correctWord": "مرح",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "مرح"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.123139Z",
+      "updatedAt": "2026-11-29T01:43:10.583231Z"
+    },
+    {
+      "id": "g3_t1_u1_q336",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the Arabic meaning of: shy",
+        "question": "Choose the Arabic meaning of: shy",
+        "options": [
+          "خجول",
+          "ودود",
+          "متعاون"
+        ],
+        "sourceText": "Choose the Arabic meaning of: shy",
+        "referenceTranslation": "خجول",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 335
+      },
+      "answerData": {
+        "correct": "خجول",
+        "correctText": "خجول",
+        "correctSentence": "خجول",
+        "correctWord": "خجول",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "خجول"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.125191Z",
+      "updatedAt": "2026-11-29T01:43:10.583285Z"
+    },
+    {
+      "id": "g3_t1_u1_q337",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the Arabic meaning of: friendly",
+        "question": "Choose the Arabic meaning of: friendly",
+        "options": [
+          "متعاون",
+          "ودود",
+          "مهذب"
+        ],
+        "sourceText": "Choose the Arabic meaning of: friendly",
+        "referenceTranslation": "ودود",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 336
+      },
+      "answerData": {
+        "correct": "ودود",
+        "correctText": "ودود",
+        "correctSentence": "ودود",
+        "correctWord": "ودود",
+        "correctIndex": 1,
+        "acceptedAnswers": [
+          "ودود"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.127333Z",
+      "updatedAt": "2026-11-29T01:43:10.583341Z"
+    },
+    {
+      "id": "g3_t1_u1_q338",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the Arabic meaning of: helpful",
+        "question": "Choose the Arabic meaning of: helpful",
+        "options": [
+          "مهذب",
+          "عطوف",
+          "متعاون"
+        ],
+        "sourceText": "Choose the Arabic meaning of: helpful",
+        "referenceTranslation": "متعاون",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 337
+      },
+      "answerData": {
+        "correct": "متعاون",
+        "correctText": "متعاون",
+        "correctSentence": "متعاون",
+        "correctWord": "متعاون",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "متعاون"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.129151Z",
+      "updatedAt": "2026-11-29T01:43:10.583394Z"
+    },
+    {
+      "id": "g3_t1_u1_q339",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the Arabic meaning of: polite",
+        "question": "Choose the Arabic meaning of: polite",
+        "options": [
+          "مهذب",
+          "عطوف",
+          "غاضب"
+        ],
+        "sourceText": "Choose the Arabic meaning of: polite",
+        "referenceTranslation": "مهذب",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 338
+      },
+      "answerData": {
+        "correct": "مهذب",
+        "correctText": "مهذب",
+        "correctSentence": "مهذب",
+        "correctWord": "مهذب",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "مهذب"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.131505Z",
+      "updatedAt": "2026-11-29T01:43:10.583449Z"
+    },
+    {
+      "id": "g3_t1_u1_q340",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the Arabic meaning of: kind",
+        "question": "Choose the Arabic meaning of: kind",
+        "options": [
+          "غاضب",
+          "عطوف",
+          "هادئ"
+        ],
+        "sourceText": "Choose the Arabic meaning of: kind",
+        "referenceTranslation": "عطوف",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 339
+      },
+      "answerData": {
+        "correct": "عطوف",
+        "correctText": "عطوف",
+        "correctSentence": "عطوف",
+        "correctWord": "عطوف",
+        "correctIndex": 1,
+        "acceptedAnswers": [
+          "عطوف"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.133411Z",
+      "updatedAt": "2026-11-29T01:43:10.583506Z"
+    },
+    {
+      "id": "g3_t1_u1_q341",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the Arabic meaning of: angry",
+        "question": "Choose the Arabic meaning of: angry",
+        "options": [
+          "هادئ",
+          "مطبخ",
+          "غاضب"
+        ],
+        "sourceText": "Choose the Arabic meaning of: angry",
+        "referenceTranslation": "غاضب",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 340
+      },
+      "answerData": {
+        "correct": "غاضب",
+        "correctText": "غاضب",
+        "correctSentence": "غاضب",
+        "correctWord": "غاضب",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "غاضب"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.135070Z",
+      "updatedAt": "2026-11-29T01:43:10.583557Z"
+    },
+    {
+      "id": "g3_t1_u1_q342",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the Arabic meaning of: quiet",
+        "question": "Choose the Arabic meaning of: quiet",
+        "options": [
+          "هادئ",
+          "مطبخ",
+          "مهرج"
+        ],
+        "sourceText": "Choose the Arabic meaning of: quiet",
+        "referenceTranslation": "هادئ",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 341
+      },
+      "answerData": {
+        "correct": "هادئ",
+        "correctText": "هادئ",
+        "correctSentence": "هادئ",
+        "correctWord": "هادئ",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "هادئ"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.136732Z",
+      "updatedAt": "2026-11-29T01:43:10.583607Z"
+    },
+    {
+      "id": "g3_t1_u1_q343",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the Arabic meaning of: kitchen",
+        "question": "Choose the Arabic meaning of: kitchen",
+        "options": [
+          "مهرج",
+          "مطبخ",
+          "جميل"
+        ],
+        "sourceText": "Choose the Arabic meaning of: kitchen",
+        "referenceTranslation": "مطبخ",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 342
+      },
+      "answerData": {
+        "correct": "مطبخ",
+        "correctText": "مطبخ",
+        "correctSentence": "مطبخ",
+        "correctWord": "مطبخ",
+        "correctIndex": 1,
+        "acceptedAnswers": [
+          "مطبخ"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.138200Z",
+      "updatedAt": "2026-11-29T01:43:10.583656Z"
+    },
+    {
+      "id": "g3_t1_u1_q344",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the Arabic meaning of: clown",
+        "question": "Choose the Arabic meaning of: clown",
+        "options": [
+          "جميل",
+          "مصري",
+          "مهرج"
+        ],
+        "sourceText": "Choose the Arabic meaning of: clown",
+        "referenceTranslation": "مهرج",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 343
+      },
+      "answerData": {
+        "correct": "مهرج",
+        "correctText": "مهرج",
+        "correctSentence": "مهرج",
+        "correctWord": "مهرج",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "مهرج"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.140504Z",
+      "updatedAt": "2026-11-29T01:43:10.583773Z"
+    },
+    {
+      "id": "g3_t1_u1_q345",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the Arabic meaning of: pretty",
+        "question": "Choose the Arabic meaning of: pretty",
+        "options": [
+          "جميل",
+          "مصري",
+          "شعر طويل"
+        ],
+        "sourceText": "Choose the Arabic meaning of: pretty",
+        "referenceTranslation": "جميل",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 344
+      },
+      "answerData": {
+        "correct": "جميل",
+        "correctText": "جميل",
+        "correctSentence": "جميل",
+        "correctWord": "جميل",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "جميل"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.143938Z",
+      "updatedAt": "2026-11-29T01:43:10.583831Z"
+    },
+    {
+      "id": "g3_t1_u1_q346",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the Arabic meaning of: Egyptian",
+        "question": "Choose the Arabic meaning of: Egyptian",
+        "options": [
+          "شعر طويل",
+          "مصري",
+          "شعر قصير"
+        ],
+        "sourceText": "Choose the Arabic meaning of: Egyptian",
+        "referenceTranslation": "مصري",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 345
+      },
+      "answerData": {
+        "correct": "مصري",
+        "correctText": "مصري",
+        "correctSentence": "مصري",
+        "correctWord": "مصري",
+        "correctIndex": 1,
+        "acceptedAnswers": [
+          "مصري"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.148168Z",
+      "updatedAt": "2026-11-29T01:43:10.583891Z"
+    },
+    {
+      "id": "g3_t1_u1_q371",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the past form of: laugh",
+        "question": "Choose the past form of: laugh",
+        "options": [
+          "laughed",
+          "reached",
+          "shared"
+        ],
+        "sourceText": "Choose the past form of: laugh",
+        "referenceTranslation": "laughed",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 370
+      },
+      "answerData": {
+        "correct": "laughed",
+        "correctText": "laughed",
+        "correctSentence": "laughed",
+        "correctWord": "laughed",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "laughed"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.217395Z",
+      "updatedAt": "2026-11-29T01:43:10.585521Z"
+    },
+    {
+      "id": "g3_t1_u1_q372",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the past form of: reach",
+        "question": "Choose the past form of: reach",
+        "options": [
+          "shared",
+          "reached",
+          "smiled"
+        ],
+        "sourceText": "Choose the past form of: reach",
+        "referenceTranslation": "reached",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 371
+      },
+      "answerData": {
+        "correct": "reached",
+        "correctText": "reached",
+        "correctSentence": "reached",
+        "correctWord": "reached",
+        "correctIndex": 1,
+        "acceptedAnswers": [
+          "reached"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.219780Z",
+      "updatedAt": "2026-11-29T01:43:10.585583Z"
+    },
+    {
+      "id": "g3_t1_u1_q373",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the past form of: share",
+        "question": "Choose the past form of: share",
+        "options": [
+          "smiled",
+          "laughed",
+          "shared"
+        ],
+        "sourceText": "Choose the past form of: share",
+        "referenceTranslation": "shared",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 372
+      },
+      "answerData": {
+        "correct": "shared",
+        "correctText": "shared",
+        "correctSentence": "shared",
+        "correctWord": "shared",
+        "correctIndex": 2,
+        "acceptedAnswers": [
+          "shared"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.221602Z",
+      "updatedAt": "2026-11-29T01:43:10.585643Z"
+    },
+    {
+      "id": "g3_t1_u1_q374",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "translationMcq",
+      "typeCode": "translation_mcq",
+      "payload": {
+        "prompt": "Choose the past form of: smile",
+        "question": "Choose the past form of: smile",
+        "options": [
+          "smiled",
+          "laughed",
+          "reached"
+        ],
+        "sourceText": "Choose the past form of: smile",
+        "referenceTranslation": "smiled",
+        "grading": "automatic",
+        "translationMode": "mcq",
+        "translationDirection": "en_to_ar",
+        "points": 1.0,
+        "displayOrder": 373
+      },
+      "answerData": {
+        "correct": "smiled",
+        "correctText": "smiled",
+        "correctSentence": "smiled",
+        "correctWord": "smiled",
+        "correctIndex": 0,
+        "acceptedAnswers": [
+          "smiled"
+        ],
+        "translationMode": "mcq"
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.223414Z",
+      "updatedAt": "2026-11-29T01:43:10.585697Z"
     }
   ],
-  "_lastModified": "2026-11-28T20:07:09.977738"
+  "_lastModified": "2026-11-29T03:43:10.817430"
 }
