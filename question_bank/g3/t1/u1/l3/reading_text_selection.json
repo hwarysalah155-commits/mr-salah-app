@@ -5,7 +5,7 @@
   "unit": 1,
   "lesson": 3,
   "questionType": "readingTextSelection",
-  "updatedAt": "2026-11-28T18:07:09.844268Z",
+  "updatedAt": "2026-11-29T01:43:11.054426Z",
   "items": [
     {
       "id": "g3_t1_u1_q106",
@@ -190,7 +190,58 @@
       "active": true,
       "createdAt": "2026-11-28T10:06:53.612028Z",
       "updatedAt": "2026-11-28T10:11:13.156628Z"
+    },
+    {
+      "id": "g3_t1_u1_q244",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "readingTextSelection",
+      "typeCode": "reading_text_selection",
+      "payload": {
+        "prompt": "What does Samira tell her friends?",
+        "question": "What does Samira tell her friends?",
+        "passage": "This is my friend Samira. She is eight years old. She is very friendly, kind and funny. She always tells jokes and helps her friends. Samira has long black hair and brown eyes. Everyone likes to play with her.",
+        "passageId": "samira",
+        "referenceAnswer": "She tells jokes.",
+        "modelAnswer": "She tells jokes.",
+        "grading": "manual_or_exact_match",
+        "points": null,
+        "displayOrder": 243
+      },
+      "answerData": {
+        "correct": "She tells jokes.",
+        "correctText": "She tells jokes.",
+        "correctSentence": "She tells jokes.",
+        "correctWord": "She tells jokes.",
+        "acceptedAnswers": [
+          "She tells jokes."
+        ],
+        "selectionAnswer": {
+          "text": "She always tells jokes",
+          "startWordIndex": 17,
+          "endWordIndex": 20,
+          "matchKind": "tokenOverlap",
+          "confidence": 0.776
+        },
+        "startWordIndex": 17,
+        "endWordIndex": 20,
+        "acceptedSpans": [
+          {
+            "startWordIndex": 17,
+            "endWordIndex": 20,
+            "text": "She always tells jokes"
+          }
+        ]
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.928496Z",
+      "updatedAt": "2026-11-29T01:43:10.086242Z"
     }
   ],
-  "_lastModified": "2026-11-28T20:07:09.850556"
+  "_lastModified": "2026-11-29T03:43:11.078569"
 }
