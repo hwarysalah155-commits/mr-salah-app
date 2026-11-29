@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 2,
+  "grade": 3,
+  "term": 1,
+  "unit": 1,
+  "lesson": 1,
+  "questionType": "listeningMcq",
+  "updatedAt": "2026-11-29T01:43:11.100981Z",
+  "items": [
+    {
+      "id": "g3_t1_u1_q273",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 1,
+      "unitTitle": "Let's Learn Together!",
+      "type": "listeningMcq",
+      "typeCode": "listening_mcq",
+      "payload": {
+        "prompt": "Sara is ___ years old.",
+        "question": "Sara is ___ years old.",
+        "options": [
+          "7",
+          "8",
+          "9"
+        ],
+        "grading": "unavailable",
+        "points": null,
+        "choices": [
+          "7",
+          "8",
+          "9"
+        ],
+        "listeningScript": "Sarah is 8 years old",
+        "hideScriptFromStudent": true,
+        "audioAvailable": true,
+        "audioPath": "audio/g3/t1/u1/lesson_1/g3_t1_u1_q273.wav",
+        "audioUrl": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/audio/g3/t1/u1/lesson_1/g3_t1_u1_q273.wav",
+        "audioMeta": {
+          "generatedBy": "systemTts",
+          "ttsLocale": "en-US",
+          "ttsVoiceId": "en-US-language",
+          "ttsSpeechRate": 0.55,
+          "ttsPitch": 0.95,
+          "generatedAt": "2026-11-29T01:42:41.635712Z",
+          "contentFingerprint": "5d269090c88bba42e29cd0e035302c7ff1fbead7"
+        },
+        "ttsFingerprint": "5d269090c88bba42e29cd0e035302c7ff1fbead7",
+        "displayOrder": 272
+      },
+      "answerData": {
+        "correctIndex": 1
+      },
+      "media": [
+        {
+          "id": "fee6213f-ca8a-4f59-9797-bbdc9ee7ecdb",
+          "kind": "audio",
+          "relativePath": "audio/g3/t1/u1/lesson_1/g3_t1_u1_q273.wav",
+          "url": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/audio/g3/t1/u1/lesson_1/g3_t1_u1_q273.wav",
+          "mimeType": "audio/wav",
+          "name": "g3_t1_u1_q273.wav",
+          "slotKey": "audio_0",
+          "generatedBy": "systemTts",
+          "ttsLocale": "en-US",
+          "ttsVoiceId": "en-US-language",
+          "ttsSpeechRate": 0.55,
+          "ttsPitch": 0.95,
+          "generatedAt": "2026-11-29T01:42:41.635712Z",
+          "ttsFingerprint": "5d269090c88bba42e29cd0e035302c7ff1fbead7"
+        }
+      ],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.021542Z",
+      "updatedAt": "2026-11-29T01:43:10.480972Z"
+    },
+    {
+      "id": "g3_t1_u1_q274",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 1,
+      "unitTitle": "Let's Learn Together!",
+      "type": "listeningMcq",
+      "typeCode": "listening_mcq",
+      "payload": {
+        "prompt": "Sara is in Primary ___.",
+        "question": "Sara is in Primary ___.",
+        "options": [
+          "two",
+          "three",
+          "four"
+        ],
+        "grading": "unavailable",
+        "points": null,
+        "listeningScript": "Sarah is in primary 3",
+        "hideScriptFromStudent": true,
+        "audioAvailable": true,
+        "audioPath": "audio/g3/t1/u1/lesson_1/g3_t1_u1_q274.wav",
+        "audioUrl": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/audio/g3/t1/u1/lesson_1/g3_t1_u1_q274.wav",
+        "audioMeta": {
+          "generatedBy": "systemTts",
+          "ttsLocale": "en-US",
+          "ttsVoiceId": "en-US-language",
+          "ttsSpeechRate": 0.55,
+          "ttsPitch": 0.95,
+          "generatedAt": "2026-11-29T01:37:08.558458Z",
+          "contentFingerprint": "00dedab4a316e0489cb935801845d16519e91686"
+        },
+        "ttsFingerprint": "00dedab4a316e0489cb935801845d16519e91686",
+        "displayOrder": 273
+      },
+      "answerData": {
+        "correctIndex": 1
+      },
+      "media": [
+        {
+          "id": "417151b3-f471-441a-9cc6-3a00993aa1ac",
+          "kind": "audio",
+          "relativePath": "audio/g3/t1/u1/lesson_1/g3_t1_u1_q274.wav",
+          "url": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/audio/g3/t1/u1/lesson_1/g3_t1_u1_q274.wav",
+          "mimeType": "audio/wav",
+          "name": "g3_t1_u1_q274.wav",
+          "slotKey": "audio_0",
+          "generatedBy": "systemTts",
+          "ttsLocale": "en-US",
+          "ttsVoiceId": "en-US-language",
+          "ttsSpeechRate": 0.55,
+          "ttsPitch": 0.95,
+          "generatedAt": "2026-11-29T01:37:08.558458Z",
+          "ttsFingerprint": "00dedab4a316e0489cb935801845d16519e91686"
+        }
+      ],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.022528Z",
+      "updatedAt": "2026-11-29T01:43:10.481141Z"
+    }
+  ],
+  "_lastModified": "2026-11-29T03:43:11.127437"
+}
