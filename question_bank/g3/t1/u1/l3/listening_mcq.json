@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 2,
+  "grade": 3,
+  "term": 1,
+  "unit": 1,
+  "lesson": 3,
+  "questionType": "listeningMcq",
+  "updatedAt": "2026-11-29T01:43:11.152756Z",
+  "items": [
+    {
+      "id": "g3_t1_u1_q275",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "listeningMcq",
+      "typeCode": "listening_mcq",
+      "payload": {
+        "prompt": "Sara is ___.",
+        "question": "Sara is ___.",
+        "options": [
+          "kind",
+          "happy",
+          "sad"
+        ],
+        "grading": "unavailable",
+        "points": null,
+        "listeningScript": "Sarah is kind",
+        "hideScriptFromStudent": true,
+        "audioAvailable": true,
+        "audioPath": "audio/g3/t1/u1/lesson_3/g3_t1_u1_q275.wav",
+        "audioUrl": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/audio/g3/t1/u1/lesson_3/g3_t1_u1_q275.wav",
+        "audioMeta": {
+          "generatedBy": "systemTts",
+          "ttsLocale": "en-US",
+          "ttsVoiceId": "en-US-language",
+          "ttsSpeechRate": 0.55,
+          "ttsPitch": 0.95,
+          "generatedAt": "2026-11-29T01:38:14.518937Z",
+          "contentFingerprint": "ab4d6d81a96fff3fbf3b7ac590388792b2182425"
+        },
+        "ttsFingerprint": "ab4d6d81a96fff3fbf3b7ac590388792b2182425",
+        "displayOrder": 274
+      },
+      "answerData": {
+        "correctIndex": 1
+      },
+      "media": [
+        {
+          "id": "5e02e55a-21ab-4489-840d-a9bbc45bf71d",
+          "kind": "audio",
+          "relativePath": "audio/g3/t1/u1/lesson_3/g3_t1_u1_q275.wav",
+          "url": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/audio/g3/t1/u1/lesson_3/g3_t1_u1_q275.wav",
+          "mimeType": "audio/wav",
+          "name": "g3_t1_u1_q275.wav",
+          "slotKey": "audio_0",
+          "generatedBy": "systemTts",
+          "ttsLocale": "en-US",
+          "ttsVoiceId": "en-US-language",
+          "ttsSpeechRate": 0.55,
+          "ttsPitch": 0.95,
+          "generatedAt": "2026-11-29T01:38:14.518937Z",
+          "ttsFingerprint": "ab4d6d81a96fff3fbf3b7ac590388792b2182425"
+        }
+      ],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.023300Z",
+      "updatedAt": "2026-11-29T01:43:10.481241Z"
+    },
+    {
+      "id": "g3_t1_u1_q291",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "listeningMcq",
+      "typeCode": "listening_mcq",
+      "payload": {
+        "prompt": "Ali is ___.",
+        "question": "Ali is ___.",
+        "options": [
+          "tall",
+          "short",
+          "shy"
+        ],
+        "grading": "unavailable",
+        "points": null,
+        "listeningScript": "Ali is tall",
+        "hideScriptFromStudent": true,
+        "audioAvailable": true,
+        "audioPath": "audio/g3/t1/u1/lesson_3/g3_t1_u1_q291.wav",
+        "audioUrl": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/audio/g3/t1/u1/lesson_3/g3_t1_u1_q291.wav",
+        "audioMeta": {
+          "generatedBy": "systemTts",
+          "ttsLocale": "en-US",
+          "ttsVoiceId": "en-US-language",
+          "ttsSpeechRate": 0.55,
+          "ttsPitch": 0.95,
+          "generatedAt": "2026-11-29T01:41:31.738458Z",
+          "contentFingerprint": "a6ce3c00eae9aa353977dcc1faba380264e894dd"
+        },
+        "ttsFingerprint": "a6ce3c00eae9aa353977dcc1faba380264e894dd",
+        "displayOrder": 290
+      },
+      "answerData": {
+        "correctIndex": 0
+      },
+      "media": [
+        {
+          "id": "c5688f26-431d-4fcb-8da8-ef148d4d0930",
+          "kind": "audio",
+          "relativePath": "audio/g3/t1/u1/lesson_3/g3_t1_u1_q291.wav",
+          "url": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/audio/g3/t1/u1/lesson_3/g3_t1_u1_q291.wav",
+          "mimeType": "audio/wav",
+          "name": "g3_t1_u1_q291.wav",
+          "slotKey": "audio_0",
+          "generatedBy": "systemTts",
+          "ttsLocale": "en-US",
+          "ttsVoiceId": "en-US-language",
+          "ttsSpeechRate": 0.55,
+          "ttsPitch": 0.95,
+          "generatedAt": "2026-11-29T01:41:31.738458Z",
+          "ttsFingerprint": "a6ce3c00eae9aa353977dcc1faba380264e894dd"
+        }
+      ],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.050599Z",
+      "updatedAt": "2026-11-29T01:43:10.481612Z"
+    },
+    {
+      "id": "g3_t1_u1_q292",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "listeningMcq",
+      "typeCode": "listening_mcq",
+      "payload": {
+        "prompt": "Ali is ___.",
+        "question": "Ali is ___.",
+        "options": [
+          "big",
+          "funny",
+          "friendly"
+        ],
+        "grading": "unavailable",
+        "points": null,
+        "choices": [
+          "big",
+          "funny",
+          "friendly"
+        ],
+        "listeningScript": "Ali is funny",
+        "hideScriptFromStudent": true,
+        "audioAvailable": true,
+        "audioPath": "audio/g3/t1/u1/lesson_3/g3_t1_u1_q292.wav",
+        "audioUrl": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/audio/g3/t1/u1/lesson_3/g3_t1_u1_q292.wav",
+        "audioMeta": {
+          "generatedBy": "systemTts",
+          "ttsLocale": "en-US",
+          "ttsVoiceId": "en-US-language",
+          "ttsSpeechRate": 0.55,
+          "ttsPitch": 0.95,
+          "generatedAt": "2026-11-29T01:40:49.103228Z",
+          "contentFingerprint": "1866b6ccf9968a1ee0e5d4108e7b27ed63fde248"
+        },
+        "ttsFingerprint": "1866b6ccf9968a1ee0e5d4108e7b27ed63fde248",
+        "imagePath": "exam_media/images/acebcb02-08ac-4ec7-8ec1-46e63184f6c0.jpg",
+        "imageUrl": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/exam_media/images/acebcb02-08ac-4ec7-8ec1-46e63184f6c0.jpg",
+        "displayOrder": 291
+      },
+      "answerData": {
+        "correctIndex": 1
+      },
+      "media": [
+        {
+          "id": "acebcb02-08ac-4ec7-8ec1-46e63184f6c0",
+          "kind": "image",
+          "relativePath": "exam_media/images/acebcb02-08ac-4ec7-8ec1-46e63184f6c0.jpg",
+          "url": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/exam_media/images/acebcb02-08ac-4ec7-8ec1-46e63184f6c0.jpg",
+          "mimeType": "image/jpeg",
+          "name": "g3_t1_u1_q277.jpg",
+          "slotKey": "main"
+        },
+        {
+          "id": "190f01c2-366d-4119-a5f3-9900c3d628cb",
+          "kind": "audio",
+          "relativePath": "audio/g3/t1/u1/lesson_3/g3_t1_u1_q292.wav",
+          "url": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/audio/g3/t1/u1/lesson_3/g3_t1_u1_q292.wav",
+          "mimeType": "audio/wav",
+          "name": "g3_t1_u1_q292.wav",
+          "slotKey": "audio_0",
+          "generatedBy": "systemTts",
+          "ttsLocale": "en-US",
+          "ttsVoiceId": "en-US-language",
+          "ttsSpeechRate": 0.55,
+          "ttsPitch": 0.95,
+          "generatedAt": "2026-11-29T01:40:49.103228Z",
+          "ttsFingerprint": "1866b6ccf9968a1ee0e5d4108e7b27ed63fde248"
+        }
+      ],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.051923Z",
+      "updatedAt": "2026-11-29T01:43:10.515698Z"
+    },
+    {
+      "id": "g3_t1_u1_q293",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 3,
+      "unitTitle": "Let's Learn Together!",
+      "type": "listeningMcq",
+      "typeCode": "listening_mcq",
+      "payload": {
+        "prompt": "He has ___ hair.",
+        "question": "He has ___ hair.",
+        "options": [
+          "green",
+          "red",
+          "brown"
+        ],
+        "grading": "unavailable",
+        "points": null,
+        "choices": [
+          "green",
+          "red",
+          "brown"
+        ],
+        "listeningScript": "he has brown hair",
+        "hideScriptFromStudent": true,
+        "audioAvailable": true,
+        "audioPath": "audio/g3/t1/u1/lesson_3/g3_t1_u1_q293.wav",
+        "audioUrl": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/audio/g3/t1/u1/lesson_3/g3_t1_u1_q293.wav",
+        "audioMeta": {
+          "generatedBy": "systemTts",
+          "ttsLocale": "en-US",
+          "ttsVoiceId": "en-US-language",
+          "ttsSpeechRate": 0.5,
+          "ttsPitch": 0.95,
+          "generatedAt": "2026-11-29T01:40:01.556795Z",
+          "contentFingerprint": "d174c7c1ad735b215053275da431616de1219c40"
+        },
+        "ttsFingerprint": "d174c7c1ad735b215053275da431616de1219c40",
+        "imagePath": "exam_media/images/7033695c-31a8-430b-942d-91b0f928cb9f.jpg",
+        "imageUrl": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/exam_media/images/7033695c-31a8-430b-942d-91b0f928cb9f.jpg",
+        "displayOrder": 292
+      },
+      "answerData": {
+        "correctIndex": 2
+      },
+      "media": [
+        {
+          "id": "7033695c-31a8-430b-942d-91b0f928cb9f",
+          "kind": "image",
+          "relativePath": "exam_media/images/7033695c-31a8-430b-942d-91b0f928cb9f.jpg",
+          "url": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/exam_media/images/7033695c-31a8-430b-942d-91b0f928cb9f.jpg",
+          "mimeType": "image/jpeg",
+          "name": "g3_t1_u1_q022.jpg",
+          "slotKey": "main"
+        },
+        {
+          "id": "bcb33110-0e3d-47c5-a025-324a10787114",
+          "kind": "audio",
+          "relativePath": "audio/g3/t1/u1/lesson_3/g3_t1_u1_q293.wav",
+          "url": "https://raw.githubusercontent.com/hwarysalah155-commits/mr-salah-app/main/audio/g3/t1/u1/lesson_3/g3_t1_u1_q293.wav",
+          "mimeType": "audio/wav",
+          "name": "g3_t1_u1_q293.wav",
+          "slotKey": "audio_0",
+          "generatedBy": "systemTts",
+          "ttsLocale": "en-US",
+          "ttsVoiceId": "en-US-language",
+          "ttsSpeechRate": 0.5,
+          "ttsPitch": 0.95,
+          "generatedAt": "2026-11-29T01:40:01.556795Z",
+          "ttsFingerprint": "d174c7c1ad735b215053275da431616de1219c40"
+        }
+      ],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.053050Z",
+      "updatedAt": "2026-11-29T01:43:10.581331Z"
+    }
+  ],
+  "_lastModified": "2026-11-29T03:43:11.166647"
+}
