@@ -5,8 +5,63 @@
   "unit": 1,
   "lesson": 4,
   "questionType": "readingTextSelection",
-  "updatedAt": "2026-11-28T18:07:09.883749Z",
+  "updatedAt": "2026-11-29T01:43:11.000835Z",
   "items": [
+    {
+      "id": "g3_t1_u1_q153",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 4,
+      "unitTitle": "Let's Learn Together!",
+      "type": "readingTextSelection",
+      "typeCode": "reading_text_selection",
+      "payload": {
+        "prompt": "What time does Amir wake up?",
+        "question": "What time does Amir wake up?",
+        "passage": "Hello, I am Amir. Every day, I wake up at 6 a.m. I brush my teeth and get dressed. After I have breakfast, I go to school. I learn and play with my friends. After school, I go home and do my homework.",
+        "passageId": "amir",
+        "referenceAnswer": "He wakes up at 6 a.m.",
+        "modelAnswer": "He wakes up at 6 a.m.",
+        "grading": "manual_or_exact_match",
+        "points": null,
+        "displayOrder": 152
+      },
+      "answerData": {
+        "correct": "He wakes up at 6 a.m.",
+        "correctText": "He wakes up at 6 a.m.",
+        "correctSentence": "He wakes up at 6 a.m.",
+        "correctWord": "He wakes up at 6 a.m.",
+        "acceptedAnswers": [
+          "He wakes up at 6 a.m."
+        ],
+        "selectionAnswer": {
+          "text": "I wake up at 6 a.m.",
+          "startWordIndex": 6,
+          "endWordIndex": 11,
+          "matchKind": "pronounShift",
+          "confidence": 0.74,
+          "pronounShiftApplied": true,
+          "shiftNotes": [
+            "he → i"
+          ]
+        },
+        "startWordIndex": 6,
+        "endWordIndex": 11,
+        "acceptedSpans": [
+          {
+            "startWordIndex": 6,
+            "endWordIndex": 11,
+            "text": "I wake up at 6 a.m."
+          }
+        ]
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:13.592954Z",
+      "updatedAt": "2026-11-29T01:43:09.420903Z"
+    },
     {
       "id": "g3_t1_u1_q154",
       "schemaVersion": 2,
@@ -66,6 +121,61 @@
       "updatedAt": "2026-11-28T18:07:09.571956Z"
     },
     {
+      "id": "g3_t1_u1_q266",
+      "schemaVersion": 2,
+      "grade": 3,
+      "term": 1,
+      "unit": 1,
+      "lesson": 4,
+      "unitTitle": "Let's Learn Together!",
+      "type": "readingTextSelection",
+      "typeCode": "reading_text_selection",
+      "payload": {
+        "prompt": "When does Zyad wake up?",
+        "question": "When does Zyad wake up?",
+        "passage": "I am Zyad. I wake up at 6 a.m. I brush my teeth and get dressed. After I have breakfast, I go to school. I learn and play with my friends. After school, I go home and do my homework.",
+        "passageId": "zyad",
+        "referenceAnswer": "He wakes up at 6 a.m.",
+        "modelAnswer": "He wakes up at 6 a.m.",
+        "grading": "manual_or_exact_match",
+        "points": null,
+        "displayOrder": 265
+      },
+      "answerData": {
+        "correct": "He wakes up at 6 a.m.",
+        "correctText": "He wakes up at 6 a.m.",
+        "correctSentence": "He wakes up at 6 a.m.",
+        "correctWord": "He wakes up at 6 a.m.",
+        "acceptedAnswers": [
+          "He wakes up at 6 a.m."
+        ],
+        "selectionAnswer": {
+          "text": "I wake up at 6 a.m.",
+          "startWordIndex": 3,
+          "endWordIndex": 8,
+          "matchKind": "pronounShift",
+          "confidence": 0.74,
+          "pronounShiftApplied": true,
+          "shiftNotes": [
+            "he → i"
+          ]
+        },
+        "startWordIndex": 3,
+        "endWordIndex": 8,
+        "acceptedSpans": [
+          {
+            "startWordIndex": 3,
+            "endWordIndex": 8,
+            "text": "I wake up at 6 a.m."
+          }
+        ]
+      },
+      "media": [],
+      "active": true,
+      "createdAt": "2026-11-28T18:32:14.009896Z",
+      "updatedAt": "2026-11-29T01:43:10.480773Z"
+    },
+    {
       "id": "g3_t1_u1_q267",
       "schemaVersion": 2,
       "grade": 3,
@@ -122,5 +232,5 @@
       "updatedAt": "2026-11-28T18:07:09.573071Z"
     }
   ],
-  "_lastModified": "2026-11-28T20:07:09.889175"
+  "_lastModified": "2026-11-29T03:43:11.036864"
 }
