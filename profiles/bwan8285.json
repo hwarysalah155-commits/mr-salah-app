@@ -433,6 +433,23 @@
             6.0,
             4.0
           ]
+        },
+        "sess_2": {
+          "ratings": [
+            "excellent",
+            "acceptable",
+            null
+          ],
+          "checks": [
+            true,
+            true,
+            false
+          ],
+          "scores": [
+            10.0,
+            4.0,
+            null
+          ]
         }
       },
       "notes": [],
@@ -440,7 +457,7 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-11-30T14:59:00.581878",
+  "_lastModified": "2026-11-30T14:59:35.633932",
   "grade": "الصف الأول الإعدادي",
   "studentTags": [],
   "paymentMode": "monthly",
