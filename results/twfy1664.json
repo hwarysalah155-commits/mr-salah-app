@@ -628,5 +628,143 @@
         ]
       }
     ]
+  },
+  {
+    "schemaVersion": 2,
+    "resultId": "res_hon0p691gq_k62xjr_gbtts5",
+    "examId": "exam_hon0ok4l73_rqiyju_t9p5r3",
+    "examTitle": "اختيار من متعدد • Unit 1 – Sample Test 1",
+    "quizName": "اختيار من متعدد • Unit 1 – Sample Test 1",
+    "studentPin": "twfy1664",
+    "pin": "twfy1664",
+    "studentName": "توفيق مصطفى سعدون",
+    "name": "توفيق مصطفى سعدون",
+    "grade": 3,
+    "term": 1,
+    "sourceType": "customized",
+    "selectedUnitIds": [
+      1
+    ],
+    "selectedLessonIds": [
+      "t1_u1_l1"
+    ],
+    "selectedQuestionTypes": [
+      "mcq"
+    ],
+    "presentationMode": "normal",
+    "score": 5,
+    "total": 5,
+    "totalQuestions": 5,
+    "percentage": 100.0,
+    "percent": "100",
+    "questionsAnswered": 5,
+    "correctCount": 5,
+    "wrongCount": 0,
+    "scoreText": "5 / 5",
+    "durationSeconds": 34,
+    "sourceQuestionIds": [
+      "8e6e4d18-616a-49ca-b0ee-8c96233d0176",
+      "g3_t1_u1_q319",
+      "g3_t1_u1_q363",
+      "g3_t1_u1_q014",
+      "g3_t1_u1_q012"
+    ],
+    "completedAt": "2026-11-30T09:09:59.066536Z",
+    "xpEarned": 100,
+    "coinsEarned": 25,
+    "stars": 3,
+    "heartsRemaining": 5,
+    "testName": "customized_exam_hon0ok4l73_rqiyju_t9p5r3",
+    "badges": [
+      "أول اختبار",
+      "نتيجة مثالية",
+      "بلا أخطاء",
+      "سريع البرق"
+    ],
+    "date": "30/11/2026",
+    "time": "11:09",
+    "summaryArabic": "الطالب اختار الدروس 1 — اختيار من متعدد فقط — النتيجة 5/5",
+    "questionResults": [
+      {
+        "questionId": "8e6e4d18-616a-49ca-b0ee-8c96233d0176",
+        "questionType": "mcq",
+        "promptSnapshot": "Choose the past form of: meet",
+        "studentAnswer": 1,
+        "studentAnswerDisplay": "met",
+        "correctAnswerSnapshot": "met",
+        "isCorrect": true,
+        "timeSpentSeconds": 5,
+        "selectedOptionIndex": 1,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q319",
+        "questionType": "mcq",
+        "promptSnapshot": "Choose the Arabic meaning of: new",
+        "studentAnswer": 1,
+        "studentAnswerDisplay": "جديد",
+        "correctAnswerSnapshot": "جديد",
+        "isCorrect": true,
+        "timeSpentSeconds": 5,
+        "selectedOptionIndex": 1,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q363",
+        "questionType": "mcq",
+        "promptSnapshot": "Choose the past form of: see",
+        "studentAnswer": 2,
+        "studentAnswerDisplay": "saw",
+        "correctAnswerSnapshot": "saw",
+        "isCorrect": true,
+        "timeSpentSeconds": 4,
+        "selectedOptionIndex": 2,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q014",
+        "questionType": "mcq",
+        "promptSnapshot": "I ___ my friends at school.",
+        "studentAnswer": 2,
+        "studentAnswerDisplay": "see",
+        "correctAnswerSnapshot": "see",
+        "isCorrect": true,
+        "timeSpentSeconds": 7,
+        "selectedOptionIndex": 2,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q012",
+        "questionType": "mcq",
+        "promptSnapshot": "What is your ___? - I'm Dina.",
+        "studentAnswer": 2,
+        "studentAnswerDisplay": "name",
+        "correctAnswerSnapshot": "name",
+        "isCorrect": true,
+        "timeSpentSeconds": 3,
+        "selectedOptionIndex": 2,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      }
+    ]
   }
 ]
