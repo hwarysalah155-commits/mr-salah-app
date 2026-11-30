@@ -502,6 +502,23 @@
             6.0,
             4.0
           ]
+        },
+        "sess_2": {
+          "ratings": [
+            "excellent",
+            null,
+            null
+          ],
+          "checks": [
+            true,
+            false,
+            false
+          ],
+          "scores": [
+            10.0,
+            null,
+            null
+          ]
         }
       },
       "notes": [],
@@ -509,7 +526,7 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-11-30T14:59:00.494017",
+  "_lastModified": "2026-11-30T14:59:21.276560",
   "grade": "",
   "studentTags": [],
   "paymentMode": "monthly",
