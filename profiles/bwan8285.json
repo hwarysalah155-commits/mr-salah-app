@@ -438,17 +438,17 @@
           "ratings": [
             "excellent",
             "acceptable",
-            null
+            "good"
           ],
           "checks": [
             true,
             true,
-            false
+            true
           ],
           "scores": [
             10.0,
             4.0,
-            null
+            6.0
           ]
         }
       },
@@ -457,7 +457,7 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-11-30T14:59:35.633932",
+  "_lastModified": "2026-11-30T14:59:37.538291",
   "grade": "الصف الأول الإعدادي",
   "studentTags": [],
   "paymentMode": "monthly",
