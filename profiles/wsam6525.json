@@ -506,17 +506,17 @@
         "sess_2": {
           "ratings": [
             "excellent",
-            null,
+            "acceptable",
             null
           ],
           "checks": [
             true,
-            false,
+            true,
             false
           ],
           "scores": [
             10.0,
-            null,
+            4.0,
             null
           ]
         }
@@ -526,7 +526,7 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-11-30T14:59:21.276560",
+  "_lastModified": "2026-11-30T14:59:24.180832",
   "grade": "",
   "studentTags": [],
   "paymentMode": "monthly",
