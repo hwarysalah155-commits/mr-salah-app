@@ -376,5 +376,257 @@
     "date": "28/11/2026",
     "time": "20:26",
     "summaryArabic": "الطالب اختار الدروس 4 — أكمل الفقرة فقط — النتيجة 2/2"
+  },
+  {
+    "schemaVersion": 2,
+    "resultId": "res_homzzhw0m7_ygprks_shq9eq",
+    "examId": "f1e1bec1-b263-42d2-b7ca-dbc7cc1a4005",
+    "examTitle": "اختبار نوفمبر",
+    "quizName": "اختبار نوفمبر",
+    "studentPin": "twfy1664",
+    "pin": "twfy1664",
+    "studentName": "توفيق مصطفى سعدون",
+    "name": "توفيق مصطفى سعدون",
+    "grade": 3,
+    "term": 1,
+    "sourceType": "customized",
+    "selectedUnitIds": [
+      1
+    ],
+    "selectedLessonIds": [
+      "t1_u1_l1",
+      "t1_u1_l2",
+      "t1_u1_l3",
+      "t1_u1_l4"
+    ],
+    "selectedQuestionTypes": [
+      "mcq",
+      "completePassage",
+      "fillBlank",
+      "readingMcq",
+      "readingTextSelection"
+    ],
+    "presentationMode": "normal",
+    "score": 8,
+    "total": 10,
+    "totalQuestions": 10,
+    "percentage": 80.0,
+    "percent": "80",
+    "questionsAnswered": 10,
+    "correctCount": 8,
+    "wrongCount": 2,
+    "scoreText": "8 / 10",
+    "durationSeconds": 168,
+    "sourceQuestionIds": [
+      "0bf78f70-f6d6-4eff-a9fc-f1760ddbd711",
+      "g3_t1_u1_q031",
+      "g3_t1_u1_q126",
+      "g3_t1_u1_q260",
+      "g3_t1_u1_q207",
+      "g3_t1_u1_q096",
+      "g3_t1_u1_q064",
+      "g3_t1_u1_q265",
+      "g3_t1_u1_q066",
+      "g3_t1_u1_q154"
+    ],
+    "completedAt": "2026-11-30T08:44:06.491013Z",
+    "xpEarned": 80,
+    "coinsEarned": 40,
+    "stars": 2,
+    "heartsRemaining": 3,
+    "testName": "customized_f1e1bec1-b263-42d2-b7ca-dbc7cc1a4005",
+    "badges": [
+      "أول اختبار",
+      "نتيجة مثالية",
+      "بلا أخطاء",
+      "سريع البرق"
+    ],
+    "date": "30/11/2026",
+    "time": "10:44",
+    "summaryArabic": "الطالب اختار الدروس 1، 2، 3، 4 — اختيار من متعدد + أكمل الفقرة + أكمل + قطعة القراءة + حدد الإجابة من القطعة — النتيجة 8/10",
+    "questionResults": [
+      {
+        "questionId": "0bf78f70-f6d6-4eff-a9fc-f1760ddbd711",
+        "questionType": "mcq",
+        "promptSnapshot": "What is your ___? - I'm Dina.",
+        "studentAnswer": 2,
+        "studentAnswerDisplay": "name",
+        "correctAnswerSnapshot": "name",
+        "isCorrect": true,
+        "timeSpentSeconds": 10,
+        "selectedOptionIndex": 2,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q031",
+        "questionType": "mcq",
+        "promptSnapshot": "___ down, when class starts.",
+        "studentAnswer": 1,
+        "studentAnswerDisplay": "Sit",
+        "correctAnswerSnapshot": "Sit",
+        "isCorrect": true,
+        "timeSpentSeconds": 7,
+        "selectedOptionIndex": 1,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l2"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q126",
+        "questionType": "complete_passage",
+        "promptSnapshot": "أكمل الفراغات باستخدام الكلمات المناسبة:",
+        "studentAnswer": [
+          "curly",
+          "tall"
+        ],
+        "studentAnswerDisplay": "[1] curly • [2] tall",
+        "correctAnswerSnapshot": "[1] curly • [2] tall",
+        "isCorrect": true,
+        "timeSpentSeconds": 16,
+        "selectedOptionIndex": null,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l3"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q260",
+        "questionType": "complete_passage",
+        "promptSnapshot": "أكمل الفراغات باستخدام الكلمات المناسبة:",
+        "studentAnswer": [
+          "watch",
+          "play"
+        ],
+        "studentAnswerDisplay": "[1] watch • [2] play",
+        "correctAnswerSnapshot": "[1] watch • [2] play",
+        "isCorrect": true,
+        "timeSpentSeconds": 12,
+        "selectedOptionIndex": null,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l4"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q207",
+        "questionType": "fill_blank",
+        "promptSnapshot": "I ___ my teeth in the morning.",
+        "studentAnswer": "brush",
+        "studentAnswerDisplay": "brush",
+        "correctAnswerSnapshot": "brush",
+        "isCorrect": true,
+        "timeSpentSeconds": 17,
+        "selectedOptionIndex": null,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l3"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q096",
+        "questionType": "fill_blank",
+        "promptSnapshot": "Don't ___ in class.",
+        "studentAnswer": "run",
+        "studentAnswerDisplay": "run",
+        "correctAnswerSnapshot": "shout",
+        "isCorrect": false,
+        "timeSpentSeconds": 13,
+        "selectedOptionIndex": null,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q064",
+        "questionType": "reading_mcq",
+        "promptSnapshot": "Asser listens carefully to his ___.",
+        "studentAnswer": 1,
+        "studentAnswerDisplay": "teachers",
+        "correctAnswerSnapshot": "teachers",
+        "isCorrect": true,
+        "timeSpentSeconds": 7,
+        "selectedOptionIndex": 1,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l2"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q265",
+        "questionType": "reading_mcq",
+        "promptSnapshot": "At school, Zyad learns and plays with his ___.",
+        "studentAnswer": 0,
+        "studentAnswerDisplay": "friends",
+        "correctAnswerSnapshot": "friends",
+        "isCorrect": true,
+        "timeSpentSeconds": 8,
+        "selectedOptionIndex": 0,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l4"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q066",
+        "questionType": "reading_text_selection",
+        "promptSnapshot": "What does Asser do when he wants to speak?",
+        "studentAnswer": {
+          "startWordIndex": 17,
+          "endWordIndex": 25,
+          "text": "He raises his hand when he wants to speak."
+        },
+        "studentAnswerDisplay": "He raises his hand when he wants to speak.",
+        "correctAnswerSnapshot": "He raises his hand",
+        "isCorrect": false,
+        "timeSpentSeconds": 24,
+        "selectedOptionIndex": null,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": {
+          "startWordIndex": 17,
+          "endWordIndex": 25,
+          "text": "He raises his hand when he wants to speak."
+        },
+        "sourceLessonIds": [
+          "t1_u1_l2"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q154",
+        "questionType": "reading_text_selection",
+        "promptSnapshot": "What does Amir do after school?",
+        "studentAnswer": {
+          "startWordIndex": 36,
+          "endWordIndex": 42,
+          "text": "I go home and do my homework."
+        },
+        "studentAnswerDisplay": "I go home and do my homework.",
+        "correctAnswerSnapshot": "I go home and do my homework.",
+        "isCorrect": true,
+        "timeSpentSeconds": 23,
+        "selectedOptionIndex": null,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": {
+          "startWordIndex": 36,
+          "endWordIndex": 42,
+          "text": "I go home and do my homework."
+        },
+        "sourceLessonIds": [
+          "t1_u1_l4"
+        ]
+      }
+    ]
   }
 ]
