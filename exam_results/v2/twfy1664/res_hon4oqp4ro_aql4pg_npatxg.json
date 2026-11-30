@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 2,
+  "resultId": "res_hon4oqp4ro_aql4pg_npatxg",
+  "examId": "exam_hon4nu2p6q_z6a3h6_pgd07f",
+  "examTitle": "تدريب شامل (4 دروس)",
+  "quizName": "تدريب شامل (4 دروس)",
+  "studentPin": "twfy1664",
+  "pin": "twfy1664",
+  "studentName": "توفيق مصطفى سعدون",
+  "name": "توفيق مصطفى سعدون",
+  "grade": 3,
+  "term": 1,
+  "sourceType": "customized",
+  "selectedUnitIds": [
+    1
+  ],
+  "selectedLessonIds": [
+    "t1_u1_l1",
+    "t1_u1_l2",
+    "t1_u1_l3",
+    "t1_u1_l4"
+  ],
+  "selectedQuestionTypes": [
+    "mcq",
+    "sentenceOrder",
+    "completePassage",
+    "readingMcq",
+    "letterUnscramble",
+    "punctuation",
+    "missingLetters",
+    "readingTextSelection",
+    "fillBlank"
+  ],
+  "presentationMode": "normal",
+  "score": 4,
+  "total": 5,
+  "totalQuestions": 5,
+  "percentage": 80.0,
+  "percent": "80",
+  "questionsAnswered": 5,
+  "correctCount": 4,
+  "wrongCount": 1,
+  "scoreText": "4 / 5",
+  "durationSeconds": 51,
+  "sourceQuestionIds": [
+    "8f2d5eba-0c80-4f05-8e23-62d6b3b8c955",
+    "g3_t1_u1_q210",
+    "g3_t1_u1_q237",
+    "g3_t1_u1_q139",
+    "g3_t1_u1_q023"
+  ],
+  "completedAt": "2026-11-30T11:34:40.071502Z",
+  "xpEarned": 40,
+  "coinsEarned": 20,
+  "stars": 2,
+  "heartsRemaining": 4,
+  "testName": "customized_exam_hon4nu2p6q_z6a3h6_pgd07f",
+  "badges": [
+    "أول اختبار",
+    "نتيجة مثالية",
+    "بلا أخطاء",
+    "سريع البرق"
+  ],
+  "date": "30/11/2026",
+  "time": "13:34",
+  "summaryArabic": "الطالب اختار الدروس 1، 2، 3، 4 — اختيار من متعدد + رتب + أكمل الفقرة + قطعة القراءة + رتب الحروف + الترقيم + الحروف الناقصة + حدد الإجابة من القطعة + أكمل — النتيجة 4/5",
+  "questionResults": [
+    {
+      "questionId": "8f2d5eba-0c80-4f05-8e23-62d6b3b8c955",
+      "questionType": "mcq",
+      "promptSnapshot": "Choose the Arabic meaning of: read",
+      "studentAnswer": 0,
+      "studentAnswerDisplay": "يقرأ",
+      "correctAnswerSnapshot": "يقرأ",
+      "isCorrect": true,
+      "timeSpentSeconds": 4,
+      "selectedOptionIndex": 0,
+      "selectedOptionIndexes": [],
+      "selectedTextSpan": null,
+      "sourceLessonIds": [
+        "t1_u1_l4"
+      ]
+    },
+    {
+      "questionId": "g3_t1_u1_q210",
+      "questionType": "sentence_order",
+      "promptSnapshot": "raise - to answer - my hand - I.",
+      "studentAnswer": [
+        "I",
+        "raise",
+        "my hand",
+        "to answer"
+      ],
+      "studentAnswerDisplay": "I raise my hand to answer",
+      "correctAnswerSnapshot": "I raise my hand to answer.",
+      "isCorrect": true,
+      "timeSpentSeconds": 4,
+      "selectedOptionIndex": null,
+      "selectedOptionIndexes": [],
+      "selectedTextSpan": null,
+      "sourceLessonIds": [
+        "t1_u1_l2"
+      ]
+    },
+    {
+      "questionId": "g3_t1_u1_q237",
+      "questionType": "complete_passage",
+      "promptSnapshot": "أكمل الفراغات باستخدام الكلمات المناسبة:",
+      "studentAnswer": [
+        "name",
+        "years"
+      ],
+      "studentAnswerDisplay": "[1] name • [2] years",
+      "correctAnswerSnapshot": "[1] name • [2] years",
+      "isCorrect": true,
+      "timeSpentSeconds": 15,
+      "selectedOptionIndex": null,
+      "selectedOptionIndexes": [],
+      "selectedTextSpan": null,
+      "sourceLessonIds": [
+        "t1_u1_l1"
+      ]
+    },
+    {
+      "questionId": "g3_t1_u1_q139",
+      "questionType": "reading_mcq",
+      "promptSnapshot": "The opposite of the underlined word \"long\" is ___.",
+      "studentAnswer": 2,
+      "studentAnswerDisplay": "small",
+      "correctAnswerSnapshot": "short",
+      "isCorrect": false,
+      "timeSpentSeconds": 5,
+      "selectedOptionIndex": 2,
+      "selectedOptionIndexes": [],
+      "selectedTextSpan": null,
+      "sourceLessonIds": [
+        "t1_u1_l3"
+      ]
+    },
+    {
+      "questionId": "g3_t1_u1_q023",
+      "questionType": "letter_unscramble",
+      "promptSnapshot": "رتب الحروف لتكوين كلمة صحيحة: g p y E t",
+      "studentAnswer": [
+        "E",
+        "g",
+        "y",
+        "p",
+        "t"
+      ],
+      "studentAnswerDisplay": "Egypt",
+      "correctAnswerSnapshot": "Egypt",
+      "isCorrect": true,
+      "timeSpentSeconds": 11,
+      "selectedOptionIndex": null,
+      "selectedOptionIndexes": [],
+      "selectedTextSpan": null,
+      "sourceLessonIds": [
+        "t1_u1_l1"
+      ]
+    }
+  ]
+}
