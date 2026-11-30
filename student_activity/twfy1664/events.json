@@ -39,6 +39,25 @@
         "xpEarned": 100,
         "coinsEarned": 25
       }
+    },
+    {
+      "eventId": "ev_res_hon4oqp4ro_aql4pg_npatxg",
+      "schemaVersion": 1,
+      "studentPin": "twfy1664",
+      "studentName": "توفيق مصطفى سعدون",
+      "grade": "3",
+      "eventType": "custom_practice_completed",
+      "entityType": "exam_result",
+      "entityId": "res_hon4oqp4ro_aql4pg_npatxg",
+      "timestamp": "2026-11-30T11:34:40.071502Z",
+      "metadata": {
+        "examTitle": "تدريب شامل (4 دروس)",
+        "score": 4,
+        "total": 5,
+        "percentage": 80.0,
+        "xpEarned": 40,
+        "coinsEarned": 20
+      }
     }
   ]
 }
