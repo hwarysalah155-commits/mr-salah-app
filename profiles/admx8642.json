@@ -329,7 +329,7 @@
       "sessions": [
         1,
         2,
-        0,
+        1,
         0,
         0,
         0,
@@ -370,7 +370,7 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-11-26T16:31:58.571847",
+  "_lastModified": "2026-11-30T14:59:00.843469",
   "grade": "الصف الثالث الابتدائي",
   "studentTags": [],
   "paymentMode": "monthly",
