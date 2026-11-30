@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 2,
+  "resultId": "res_honmv4pmc2_nkg7bq_h56bxp",
+  "examId": "exam_honmtx923r_5qr6vs_lumv55",
+  "examTitle": "تدريب شامل (4 دروس)",
+  "quizName": "تدريب شامل (4 دروس)",
+  "studentPin": "twfy1664",
+  "pin": "twfy1664",
+  "studentName": "توفيق مصطفى سعدون",
+  "name": "توفيق مصطفى سعدون",
+  "grade": 3,
+  "term": 1,
+  "sourceType": "customized",
+  "selectedUnitIds": [
+    1
+  ],
+  "selectedLessonIds": [
+    "t1_u1_l1",
+    "t1_u1_l2",
+    "t1_u1_l3",
+    "t1_u1_l4"
+  ],
+  "selectedQuestionTypes": [
+    "mcq",
+    "sentenceOrder",
+    "completePassage",
+    "readingMcq",
+    "letterUnscramble",
+    "punctuation",
+    "missingLetters",
+    "readingTextSelection",
+    "fillBlank"
+  ],
+  "presentationMode": "ropeJump",
+  "score": 2,
+  "total": 5,
+  "totalQuestions": 5,
+  "percentage": 40.0,
+  "percent": "40",
+  "questionsAnswered": 5,
+  "correctCount": 2,
+  "wrongCount": 3,
+  "scoreText": "2 / 5",
+  "durationSeconds": 68,
+  "sourceQuestionIds": [
+    "da38500e-03ce-4185-b474-21535a141188",
+    "g3_t1_u1_q024",
+    "g3_t1_u1_q057",
+    "g3_t1_u1_q165",
+    "g3_t1_u1_q022"
+  ],
+  "completedAt": "2026-11-30T22:34:08.482673Z",
+  "xpEarned": 20,
+  "coinsEarned": 10,
+  "stars": 0,
+  "heartsRemaining": 2,
+  "testName": "customized_exam_honmtx923r_5qr6vs_lumv55",
+  "badges": [
+    "أول اختبار",
+    "نتيجة مثالية",
+    "بلا أخطاء",
+    "سريع البرق"
+  ],
+  "date": "01/12/2026",
+  "time": "00:34",
+  "summaryArabic": "الطالب اختار الدروس 1، 2، 3، 4 — اختيار من متعدد + رتب + أكمل الفقرة + قطعة القراءة + رتب الحروف + الترقيم + الحروف الناقصة + حدد الإجابة من القطعة + أكمل — النتيجة 2/5",
+  "questionResults": [
+    {
+      "questionId": "da38500e-03ce-4185-b474-21535a141188",
+      "questionType": "mcq",
+      "promptSnapshot": "My brother is ___. He is not short.",
+      "studentAnswer": 2,
+      "studentAnswerDisplay": "straight",
+      "correctAnswerSnapshot": "tall",
+      "isCorrect": false,
+      "timeSpentSeconds": 2,
+      "selectedOptionIndex": 2,
+      "selectedOptionIndexes": [],
+      "selectedTextSpan": null,
+      "sourceLessonIds": [
+        "t1_u1_l3"
+      ]
+    },
+    {
+      "questionId": "g3_t1_u1_q024",
+      "questionType": "sentence_order",
+      "promptSnapshot": "meet - Nice - to - you.",
+      "studentAnswer": [
+        "you",
+        "Nice",
+        "to",
+        "meet"
+      ],
+      "studentAnswerDisplay": "you Nice to meet",
+      "correctAnswerSnapshot": "Nice to meet you.",
+      "isCorrect": false,
+      "timeSpentSeconds": 4,
+      "selectedOptionIndex": null,
+      "selectedOptionIndexes": [],
+      "selectedTextSpan": null,
+      "sourceLessonIds": [
+        "t1_u1_l1"
+      ]
+    },
+    {
+      "questionId": "g3_t1_u1_q057",
+      "questionType": "complete_passage",
+      "promptSnapshot": "أكمل الفراغات باستخدام الكلمات المناسبة:",
+      "studentAnswer": [
+        "class",
+        "shout"
+      ],
+      "studentAnswerDisplay": "[1] class • [2] shout",
+      "correctAnswerSnapshot": "[1] class • [2] sit",
+      "isCorrect": false,
+      "timeSpentSeconds": 2,
+      "selectedOptionIndex": null,
+      "selectedOptionIndexes": [],
+      "selectedTextSpan": null,
+      "sourceLessonIds": [
+        "t1_u1_l2"
+      ]
+    },
+    {
+      "questionId": "g3_t1_u1_q165",
+      "questionType": "reading_mcq",
+      "promptSnapshot": "Sara's brother is ___ years old.",
+      "studentAnswer": 1,
+      "studentAnswerDisplay": "10",
+      "correctAnswerSnapshot": "10",
+      "isCorrect": true,
+      "timeSpentSeconds": 1,
+      "selectedOptionIndex": 1,
+      "selectedOptionIndexes": [],
+      "selectedTextSpan": null,
+      "sourceLessonIds": [
+        "t1_u1_l4"
+      ]
+    },
+    {
+      "questionId": "g3_t1_u1_q022",
+      "questionType": "letter_unscramble",
+      "promptSnapshot": "رتب الحروف لتكوين كلمة صحيحة: e y d o G o b",
+      "studentAnswer": [
+        "G",
+        "o",
+        "o",
+        "d",
+        "b",
+        "y",
+        "e"
+      ],
+      "studentAnswerDisplay": "Goodbye",
+      "correctAnswerSnapshot": "Goodbye",
+      "isCorrect": true,
+      "timeSpentSeconds": 10,
+      "selectedOptionIndex": null,
+      "selectedOptionIndexes": [],
+      "selectedTextSpan": null,
+      "sourceLessonIds": [
+        "t1_u1_l1"
+      ]
+    }
+  ]
+}
