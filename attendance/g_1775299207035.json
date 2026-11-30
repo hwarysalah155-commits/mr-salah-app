@@ -1,16 +1,16 @@
 {
   "groupId": "g_1775299207035",
   "sessionDates": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
+    "09/11",
+    "12/11",
+    "16/11",
+    "19/11",
+    "23/11",
+    "26/11",
+    "30/11",
+    "03/12"
   ],
-  "scheduleAnchorDate": null,
+  "scheduleAnchorDate": "2026-11-09",
   "students": [
     {
       "id": "st_1775299231527",
@@ -79,5 +79,5 @@
       "studentTags": []
     }
   ],
-  "_lastModified": "2026-11-30T16:29:31.070759"
+  "_lastModified": "2026-11-30T16:29:39.470354"
 }
