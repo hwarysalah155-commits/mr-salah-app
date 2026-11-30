@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "studentPin": "twfy1664",
+  "cachedBalance": 65,
+  "updatedAt": "2026-11-30T09:11:42.490135Z",
+  "transactions": [
+    {
+      "transactionId": "earn_result_res_hon0p691gq_k62xjr_gbtts5",
+      "schemaVersion": 1,
+      "studentPin": "twfy1664",
+      "type": "earn",
+      "amount": 25,
+      "reason": "نقاط اختبار: اختيار من متعدد • Unit 1 – Sample Test 1",
+      "relatedResultId": "res_hon0p691gq_k62xjr_gbtts5",
+      "createdAt": "2026-11-30T09:09:59.066536Z"
+    },
+    {
+      "transactionId": "earn_result_res_homzzhw0m7_ygprks_shq9eq",
+      "schemaVersion": 1,
+      "studentPin": "twfy1664",
+      "type": "earn",
+      "amount": 40,
+      "reason": "نقاط اختبار: اختبار نوفمبر",
+      "relatedResultId": "res_homzzhw0m7_ygprks_shq9eq",
+      "createdAt": "2026-11-30T08:44:06.491013Z"
+    }
+  ],
+  "_lastModified": "2026-11-30T11:11:42.502147"
+}
