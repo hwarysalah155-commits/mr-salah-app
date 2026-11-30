@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "studentPin": "twfy1664",
+  "events": [
+    {
+      "eventId": "ev_res_homzzhw0m7_ygprks_shq9eq",
+      "schemaVersion": 1,
+      "studentPin": "twfy1664",
+      "studentName": "توفيق مصطفى سعدون",
+      "grade": "3",
+      "eventType": "custom_practice_completed",
+      "entityType": "exam_result",
+      "entityId": "res_homzzhw0m7_ygprks_shq9eq",
+      "timestamp": "2026-11-30T08:44:06.491013Z",
+      "metadata": {
+        "examTitle": "اختبار نوفمبر",
+        "score": 8,
+        "total": 10,
+        "percentage": 80.0,
+        "xpEarned": 80,
+        "coinsEarned": 40
+      }
+    }
+  ]
+}
