@@ -77,6 +77,25 @@
         "xpEarned": 20,
         "coinsEarned": 10
       }
+    },
+    {
+      "eventId": "ev_res_hoo3r4rwqt_6vks3c_nltji4",
+      "schemaVersion": 1,
+      "studentPin": "twfy1664",
+      "studentName": "توفيق مصطفى سعدون",
+      "grade": "3",
+      "eventType": "custom_practice_completed",
+      "entityType": "exam_result",
+      "entityId": "res_hoo3r4rwqt_6vks3c_nltji4",
+      "timestamp": "2026-12-01T08:46:52.032108Z",
+      "metadata": {
+        "examTitle": "اختيار من متعدد • Unit 1 – Sample Test 1",
+        "score": 5,
+        "total": 5,
+        "percentage": 100.0,
+        "xpEarned": 100,
+        "coinsEarned": 25
+      }
     }
   ]
 }
