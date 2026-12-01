@@ -1094,5 +1094,143 @@
         ]
       }
     ]
+  },
+  {
+    "schemaVersion": 2,
+    "resultId": "res_hoo3r4rwqt_6vks3c_nltji4",
+    "examId": "exam_hoo3q2ih1s_ls8386_l2m37h",
+    "examTitle": "اختيار من متعدد • Unit 1 – Sample Test 1",
+    "quizName": "اختيار من متعدد • Unit 1 – Sample Test 1",
+    "studentPin": "twfy1664",
+    "pin": "twfy1664",
+    "studentName": "توفيق مصطفى سعدون",
+    "name": "توفيق مصطفى سعدون",
+    "grade": 3,
+    "term": 1,
+    "sourceType": "customized",
+    "selectedUnitIds": [
+      1
+    ],
+    "selectedLessonIds": [
+      "t1_u1_l1"
+    ],
+    "selectedQuestionTypes": [
+      "mcq"
+    ],
+    "presentationMode": "treasurePath",
+    "score": 5,
+    "total": 5,
+    "totalQuestions": 5,
+    "percentage": 100.0,
+    "percent": "100",
+    "questionsAnswered": 5,
+    "correctCount": 5,
+    "wrongCount": 0,
+    "scoreText": "5 / 5",
+    "durationSeconds": 61,
+    "sourceQuestionIds": [
+      "v1_g3_t1_u1_l1_mcq_0",
+      "g3_t1_u1_q318",
+      "v1_g3_t1_u1_l1_mcq_1",
+      "afddca82-d654-42ea-b41f-486beb188611",
+      "g3_t1_u1_q317"
+    ],
+    "completedAt": "2026-12-01T08:46:52.032108Z",
+    "xpEarned": 100,
+    "coinsEarned": 25,
+    "stars": 3,
+    "heartsRemaining": 5,
+    "testName": "customized_exam_hoo3q2ih1s_ls8386_l2m37h",
+    "badges": [
+      "أول اختبار",
+      "نتيجة مثالية",
+      "بلا أخطاء",
+      "سريع البرق"
+    ],
+    "date": "01/12/2026",
+    "time": "10:46",
+    "summaryArabic": "الطالب اختار الدروس 1 — اختيار من متعدد فقط — النتيجة 5/5",
+    "questionResults": [
+      {
+        "questionId": "v1_g3_t1_u1_l1_mcq_0",
+        "questionType": "mcq",
+        "promptSnapshot": "Nice to ___ you.",
+        "studentAnswer": 1,
+        "studentAnswerDisplay": "meet",
+        "correctAnswerSnapshot": "meet",
+        "isCorrect": true,
+        "timeSpentSeconds": 24,
+        "selectedOptionIndex": 1,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q318",
+        "questionType": "mcq",
+        "promptSnapshot": "Choose the Arabic meaning of: nice",
+        "studentAnswer": 0,
+        "studentAnswerDisplay": "لطيف",
+        "correctAnswerSnapshot": "لطيف",
+        "isCorrect": true,
+        "timeSpentSeconds": 11,
+        "selectedOptionIndex": 0,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "v1_g3_t1_u1_l1_mcq_1",
+        "questionType": "mcq",
+        "promptSnapshot": "How ___ are you? - I am 8 years old.",
+        "studentAnswer": 0,
+        "studentAnswerDisplay": "old",
+        "correctAnswerSnapshot": "old",
+        "isCorrect": true,
+        "timeSpentSeconds": 6,
+        "selectedOptionIndex": 0,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "afddca82-d654-42ea-b41f-486beb188611",
+        "questionType": "mcq",
+        "promptSnapshot": "Choose the Arabic meaning of: someone",
+        "studentAnswer": 0,
+        "studentAnswerDisplay": "شخص ما",
+        "correctAnswerSnapshot": "شخص ما",
+        "isCorrect": true,
+        "timeSpentSeconds": 9,
+        "selectedOptionIndex": 0,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q317",
+        "questionType": "mcq",
+        "promptSnapshot": "Choose the Arabic meaning of: fine",
+        "studentAnswer": 2,
+        "studentAnswerDisplay": "بخير",
+        "correctAnswerSnapshot": "بخير",
+        "isCorrect": true,
+        "timeSpentSeconds": 6,
+        "selectedOptionIndex": 2,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      }
+    ]
   }
 ]
