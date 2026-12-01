@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "studentPin": "twfy1664",
-  "cachedBalance": 85,
-  "updatedAt": "2026-11-30T22:28:40.418381Z",
+  "cachedBalance": 95,
+  "updatedAt": "2026-12-01T08:21:09.162477Z",
   "transactions": [
     {
       "transactionId": "earn_result_res_homzzhw0m7_ygprks_shq9eq",
@@ -33,7 +33,17 @@
       "reason": "نقاط اختبار: تدريب شامل (4 دروس)",
       "relatedResultId": "res_hon4oqp4ro_aql4pg_npatxg",
       "createdAt": "2026-11-30T11:34:40.071502Z"
+    },
+    {
+      "transactionId": "earn_result_res_honmv4pmc2_nkg7bq_h56bxp",
+      "schemaVersion": 1,
+      "studentPin": "twfy1664",
+      "type": "earn",
+      "amount": 10,
+      "reason": "نقاط اختبار: تدريب شامل (4 دروس)",
+      "relatedResultId": "res_honmv4pmc2_nkg7bq_h56bxp",
+      "createdAt": "2026-11-30T22:34:08.482673Z"
     }
   ],
-  "_lastModified": "2026-12-01T00:28:40.535161"
+  "_lastModified": "2026-12-01T10:21:09.210061"
 }
