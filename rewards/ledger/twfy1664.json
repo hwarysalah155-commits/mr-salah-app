@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "studentPin": "twfy1664",
-  "cachedBalance": 95,
-  "updatedAt": "2026-12-01T08:21:09.162477Z",
+  "cachedBalance": 120,
+  "updatedAt": "2026-12-02T11:15:48.625901Z",
   "transactions": [
     {
       "transactionId": "earn_result_res_homzzhw0m7_ygprks_shq9eq",
@@ -43,7 +43,17 @@
       "reason": "نقاط اختبار: تدريب شامل (4 دروس)",
       "relatedResultId": "res_honmv4pmc2_nkg7bq_h56bxp",
       "createdAt": "2026-11-30T22:34:08.482673Z"
+    },
+    {
+      "transactionId": "earn_result_res_hoo3r4rwqt_6vks3c_nltji4",
+      "schemaVersion": 1,
+      "studentPin": "twfy1664",
+      "type": "earn",
+      "amount": 25,
+      "reason": "نقاط اختبار: اختيار من متعدد • Unit 1 – Sample Test 1",
+      "relatedResultId": "res_hoo3r4rwqt_6vks3c_nltji4",
+      "createdAt": "2026-12-01T08:46:52.032108Z"
     }
   ],
-  "_lastModified": "2026-12-01T10:21:09.210061"
+  "_lastModified": "2026-12-02T13:15:48.709900"
 }
