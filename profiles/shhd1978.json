@@ -355,15 +355,25 @@
       "startDate": "16/10/2026",
       "endDate": "02/12/2026",
       "isClosed": true,
-      "paid": false,
-      "payment": 0.0,
+      "paid": true,
+      "payment": 600.0,
       "expectedPayment": 600.0,
       "paymentModeSnapshot": "monthly",
       "lessonFeeSnapshot": 20.0,
       "monthlyFeeSnapshot": 600.0,
       "actualSessionCount": 8,
       "sessionPayments": [],
-      "payments": [],
+      "payments": [
+        {
+          "id": "pay_1796218618234_795",
+          "amount": 600.0,
+          "createdAt": "02/12/2026",
+          "type": "monthly",
+          "monthNumber": 4,
+          "status": "active",
+          "note": "سداد شهر سابق"
+        }
+      ],
       "sessions": [
         1,
         1,
@@ -446,7 +456,7 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-12-02T15:36:43.860535",
+  "_lastModified": "2026-12-02T15:36:58.252689",
   "grade": "الصف الثاني الإعدادي",
   "paymentMode": "monthly",
   "lessonFee": 20.0,
