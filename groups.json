@@ -144,7 +144,7 @@
       "id": "g_1795611384932",
       "name": "مجموعة ابراهيم وعلي",
       "days": "أحد وأربعاء",
-      "time": "19:00",
+      "time": "18:00",
       "durationMinutes": 60,
       "paused": false,
       "studentCount": 2,
@@ -171,5 +171,5 @@
       "maxCapacity": 20
     }
   ],
-  "_lastModified": "2026-11-30T16:30:19.641247"
+  "_lastModified": "2026-12-02T18:36:27.283822"
 }
