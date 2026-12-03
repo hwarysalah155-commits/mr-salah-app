@@ -1232,5 +1232,241 @@
         ]
       }
     ]
+  },
+  {
+    "schemaVersion": 2,
+    "resultId": "res_hoq8pmgzmf_ojzys9_5yfxa3",
+    "examId": "quizzes/g3/t1/u1/lesson_1_Unit_1_–_Sample_Test_1.json",
+    "examTitle": "درس 1: Unit 1 – Sample Test 1",
+    "quizName": "درس 1: Unit 1 – Sample Test 1",
+    "studentPin": "twfy1664",
+    "pin": "twfy1664",
+    "studentName": "توفيق مصطفى سعدون",
+    "name": "توفيق مصطفى سعدون",
+    "grade": 3,
+    "term": 1,
+    "sourceType": "fixed",
+    "selectedUnitIds": [
+      1
+    ],
+    "selectedLessonIds": [
+      "t1_u1_l1"
+    ],
+    "selectedQuestionTypes": [
+      "mcq",
+      "sentenceOrder"
+    ],
+    "presentationMode": "runnerGates",
+    "score": 10,
+    "total": 10,
+    "totalQuestions": 10,
+    "percentage": 100.0,
+    "percent": "100",
+    "questionsAnswered": 10,
+    "correctCount": 10,
+    "wrongCount": 0,
+    "scoreText": "10 / 10",
+    "durationSeconds": 211,
+    "sourceQuestionIds": [
+      "g3_t1_u1_q231",
+      "g3_t1_u1_q232",
+      "g3_t1_u1_q233",
+      "g3_t1_u1_q234",
+      "g3_t1_u1_q235",
+      "g3_t1_u1_q236",
+      "g3_t1_u1_q241",
+      "g3_t1_u1_q242",
+      "g3_t1_u1_q245",
+      "g3_t1_u1_q246"
+    ],
+    "completedAt": "2026-12-03T07:18:53.062966Z",
+    "xpEarned": 150,
+    "coinsEarned": 50,
+    "stars": 3,
+    "heartsRemaining": 5,
+    "testName": "term1_unit1_lesson1",
+    "badges": [
+      "أول اختبار",
+      "نتيجة مثالية",
+      "بلا أخطاء",
+      "سريع البرق"
+    ],
+    "date": "03/12/2026",
+    "time": "09:18",
+    "summaryArabic": "الطالب اختار الدروس 1 — اختيار من متعدد + رتب — النتيجة 10/10",
+    "questionResults": [
+      {
+        "questionId": "g3_t1_u1_q231",
+        "questionType": "mcq",
+        "promptSnapshot": "He ___ my brother.",
+        "studentAnswer": 1,
+        "studentAnswerDisplay": "is",
+        "correctAnswerSnapshot": "is",
+        "isCorrect": true,
+        "timeSpentSeconds": 21,
+        "selectedOptionIndex": 1,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q232",
+        "questionType": "mcq",
+        "promptSnapshot": "My friends ___ to school by bus.",
+        "studentAnswer": 2,
+        "studentAnswerDisplay": "go",
+        "correctAnswerSnapshot": "go",
+        "isCorrect": true,
+        "timeSpentSeconds": 13,
+        "selectedOptionIndex": 2,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q233",
+        "questionType": "mcq",
+        "promptSnapshot": "If you want to answer, ___ your hand.",
+        "studentAnswer": 0,
+        "studentAnswerDisplay": "raise",
+        "correctAnswerSnapshot": "raise",
+        "isCorrect": true,
+        "timeSpentSeconds": 12,
+        "selectedOptionIndex": 0,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q234",
+        "questionType": "mcq",
+        "promptSnapshot": "When the class starts, we ___.",
+        "studentAnswer": 1,
+        "studentAnswerDisplay": "sit down",
+        "correctAnswerSnapshot": "sit down",
+        "isCorrect": true,
+        "timeSpentSeconds": 39,
+        "selectedOptionIndex": 1,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q235",
+        "questionType": "mcq",
+        "promptSnapshot": "I ___ my homework after school.",
+        "studentAnswer": 0,
+        "studentAnswerDisplay": "do",
+        "correctAnswerSnapshot": "do",
+        "isCorrect": true,
+        "timeSpentSeconds": 9,
+        "selectedOptionIndex": 0,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q236",
+        "questionType": "mcq",
+        "promptSnapshot": "Huda ___ her bed every day.",
+        "studentAnswer": 2,
+        "studentAnswerDisplay": "makes",
+        "correctAnswerSnapshot": "makes",
+        "isCorrect": true,
+        "timeSpentSeconds": 10,
+        "selectedOptionIndex": 2,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q241",
+        "questionType": "mcq",
+        "promptSnapshot": "This is my friend Samira. She is eight years old. She is very friendly, kind and funny. She always tells jokes and helps her friends. Samira has long black hair and brown eyes. Everyone likes to play with her.\n\nSamira has ___ black hair and brown eyes.",
+        "studentAnswer": 0,
+        "studentAnswerDisplay": "long",
+        "correctAnswerSnapshot": "long",
+        "isCorrect": true,
+        "timeSpentSeconds": 18,
+        "selectedOptionIndex": 0,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q242",
+        "questionType": "mcq",
+        "promptSnapshot": "This is my friend Samira. She is eight years old. She is very friendly, kind and funny. She always tells jokes and helps her friends. Samira has long black hair and brown eyes. Everyone likes to play with her.\n\nPeople like Samira because she is ___.",
+        "studentAnswer": 2,
+        "studentAnswerDisplay": "kind",
+        "correctAnswerSnapshot": "kind",
+        "isCorrect": true,
+        "timeSpentSeconds": 14,
+        "selectedOptionIndex": 2,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q245",
+        "questionType": "sentence_order",
+        "promptSnapshot": "رتب الكلمات لتكوين جملة صحيحة",
+        "studentAnswer": [
+          "I",
+          "have",
+          "black",
+          "hair"
+        ],
+        "studentAnswerDisplay": "I have black hair",
+        "correctAnswerSnapshot": "I have black hair.",
+        "isCorrect": true,
+        "timeSpentSeconds": 46,
+        "selectedOptionIndex": null,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      },
+      {
+        "questionId": "g3_t1_u1_q246",
+        "questionType": "sentence_order",
+        "promptSnapshot": "رتب الكلمات لتكوين جملة صحيحة",
+        "studentAnswer": [
+          "May",
+          "I",
+          "go",
+          "to",
+          "the",
+          "bathroom"
+        ],
+        "studentAnswerDisplay": "May I go to the bathroom",
+        "correctAnswerSnapshot": "May I go to the bathroom?",
+        "isCorrect": true,
+        "timeSpentSeconds": 17,
+        "selectedOptionIndex": null,
+        "selectedOptionIndexes": [],
+        "selectedTextSpan": null,
+        "sourceLessonIds": [
+          "t1_u1_l1"
+        ]
+      }
+    ]
   }
 ]
