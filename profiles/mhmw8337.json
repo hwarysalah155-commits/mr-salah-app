@@ -448,7 +448,7 @@
         1,
         2,
         1,
-        1
+        0
       ],
       "sessionDates": [
         "22/10",
@@ -542,7 +542,7 @@
       ]
     }
   ],
-  "_lastModified": "2026-12-03T17:13:30.303723",
+  "_lastModified": "2026-12-03T17:15:05.391681",
   "grade": "الصف الأول الإعدادي",
   "studentTags": [],
   "paymentMode": "monthly",
