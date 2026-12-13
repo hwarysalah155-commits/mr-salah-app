@@ -321,8 +321,8 @@
         1,
         2,
         1,
-        0,
-        0
+        2,
+        2
       ],
       "sessionDates": [
         "12/11",
@@ -340,7 +340,7 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-12-02T15:59:38.861114",
+  "_lastModified": "2026-12-07T17:13:25.676657",
   "grade": "الصف الأول الإعدادي",
   "paymentMode": "monthly",
   "lessonFee": 20.0,
