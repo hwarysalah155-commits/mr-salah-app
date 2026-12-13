@@ -20,11 +20,11 @@
       "joiningDate": "25/03/2026",
       "sessions": [
         1,
-        0,
-        0,
-        0,
-        0,
-        0,
+        2,
+        2,
+        2,
+        2,
+        2,
         0,
         0
       ],
@@ -53,11 +53,11 @@
       "joiningDate": "25/03/2026",
       "sessions": [
         1,
-        0,
-        0,
-        0,
-        0,
-        0,
+        2,
+        2,
+        2,
+        2,
+        2,
         0,
         0
       ],
@@ -86,17 +86,17 @@
       "joiningDate": "25/03/2026",
       "sessions": [
         1,
-        0,
-        0,
-        0,
-        0,
-        0,
+        2,
+        2,
+        2,
+        2,
+        2,
         0,
         0
       ],
       "paid": false,
       "payment": 0.0,
-      "expectedPayment": 160.0,
+      "expectedPayment": 20.0,
       "phone": "",
       "imagePath": null,
       "homeworks": [
@@ -112,5 +112,5 @@
       "studentTags": []
     }
   ],
-  "_lastModified": "2026-11-25T15:48:10.790808"
+  "_lastModified": "2026-12-13T17:17:53.048508"
 }
