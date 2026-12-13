@@ -141,8 +141,8 @@
         1,
         2,
         1,
-        0,
-        0
+        2,
+        2
       ],
       "sessionDates": [
         "12/11",
@@ -160,7 +160,7 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-12-03T17:15:33.327583",
+  "_lastModified": "2026-12-07T20:05:22.396300",
   "grade": "",
   "paymentMode": "monthly",
   "lessonFee": 20.0,
