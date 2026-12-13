@@ -22,15 +22,15 @@
         2,
         1,
         1,
-        0,
-        0,
-        0,
+        2,
+        2,
+        2,
         0,
         0
       ],
       "paid": true,
       "payment": 40.0,
-      "expectedPayment": 160.0,
+      "expectedPayment": 40.0,
       "phone": "",
       "imagePath": null,
       "homeworks": [
@@ -55,15 +55,15 @@
         1,
         1,
         1,
-        0,
-        0,
-        0,
+        2,
+        2,
+        2,
         0,
         0
       ],
       "paid": true,
       "payment": 60.0,
-      "expectedPayment": 0.0,
+      "expectedPayment": 60.0,
       "phone": "",
       "imagePath": null,
       "homeworks": [
@@ -88,15 +88,15 @@
         1,
         1,
         1,
-        0,
-        0,
-        0,
+        2,
+        2,
+        2,
         0,
         0
       ],
       "paid": true,
       "payment": 60.0,
-      "expectedPayment": 160.0,
+      "expectedPayment": 60.0,
       "phone": "",
       "imagePath": null,
       "homeworks": [
@@ -121,15 +121,15 @@
         1,
         1,
         1,
-        0,
-        0,
-        0,
+        2,
+        2,
+        2,
         0,
         0
       ],
       "paid": true,
       "payment": 60.0,
-      "expectedPayment": 160.0,
+      "expectedPayment": 60.0,
       "phone": "",
       "imagePath": null,
       "homeworks": [
@@ -145,5 +145,5 @@
       "studentTags": []
     }
   ],
-  "_lastModified": "2026-11-25T15:48:10.782594"
+  "_lastModified": "2026-12-13T17:17:52.791235"
 }
