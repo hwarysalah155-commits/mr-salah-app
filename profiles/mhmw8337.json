@@ -420,14 +420,15 @@
       "monthNumber": 4,
       "groupId": "g_1775299207035",
       "startDate": "15/10/2026",
-      "endDate": null,
-      "isClosed": false,
+      "endDate": "14/12/2026",
+      "isClosed": true,
       "paid": false,
       "payment": 0.0,
       "expectedPayment": 600.0,
       "paymentModeSnapshot": "monthly",
       "lessonFeeSnapshot": 20.0,
       "monthlyFeeSnapshot": 600.0,
+      "actualSessionCount": 8,
       "sessionPayments": [],
       "payments": [
         {
@@ -448,7 +449,7 @@
         1,
         2,
         1,
-        2
+        1
       ],
       "sessionDates": [
         "22/10",
@@ -540,9 +541,47 @@
           "date": "09/11"
         }
       ]
+    },
+    {
+      "monthNumber": 5,
+      "startDate": "14/12/2026",
+      "endDate": null,
+      "isClosed": false,
+      "paid": false,
+      "payment": 0.0,
+      "expectedPayment": 0.0,
+      "paymentModeSnapshot": "monthly",
+      "lessonFeeSnapshot": 20.0,
+      "monthlyFeeSnapshot": 600.0,
+      "sessionPayments": [],
+      "payments": [],
+      "sessions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionDates": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "eval": {},
+      "notes": [],
+      "examScores": [],
+      "homeworks": []
     }
   ],
-  "_lastModified": "2026-12-14T18:59:35.314383",
+  "_lastModified": "2026-12-14T18:59:43.408646",
   "grade": "الصف الأول الإعدادي",
   "studentTags": [],
   "paymentMode": "monthly",
