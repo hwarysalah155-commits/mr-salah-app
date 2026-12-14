@@ -19,7 +19,7 @@
       "grade": "",
       "joiningDate": "25/11/2026",
       "sessions": [
-        0,
+        2,
         0,
         0,
         0,
@@ -52,7 +52,7 @@
       "grade": "",
       "joiningDate": "25/11/2026",
       "sessions": [
-        0,
+        2,
         0,
         0,
         0,
@@ -85,7 +85,7 @@
       "grade": "",
       "joiningDate": "25/11/2026",
       "sessions": [
-        0,
+        2,
         0,
         0,
         0,
@@ -118,7 +118,7 @@
       "grade": "",
       "joiningDate": "25/11/2026",
       "sessions": [
-        0,
+        2,
         0,
         0,
         0,
@@ -145,5 +145,5 @@
       "studentTags": []
     }
   ],
-  "_lastModified": "2026-12-14T19:01:20.500967"
+  "_lastModified": "2026-12-14T19:09:39.863361"
 }
