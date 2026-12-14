@@ -483,11 +483,11 @@
       "payments": [],
       "sessions": [
         1,
-        0,
-        0,
-        0,
-        0,
-        0,
+        2,
+        2,
+        2,
+        2,
+        2,
         0,
         0
       ],
@@ -507,7 +507,7 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-11-25T15:39:07.243121",
+  "_lastModified": "2026-12-13T17:17:53.072965",
   "grade": "الصف الرابع الابتدائي",
   "paymentMode": "perSession",
   "lessonFee": 20.0,
