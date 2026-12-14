@@ -369,14 +369,23 @@
           "paidAt": "25/11/2026"
         }
       ],
-      "payments": [],
+      "payments": [
+        {
+          "id": "legacy_4",
+          "amount": 40.0,
+          "createdAt": "16/10/2026",
+          "type": "monthly",
+          "monthNumber": 4,
+          "status": "active"
+        }
+      ],
       "sessions": [
         2,
         1,
         1,
-        0,
-        0,
-        0,
+        2,
+        2,
+        2,
         0,
         0
       ],
@@ -396,7 +405,7 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-11-25T15:37:52.082188",
+  "_lastModified": "2026-12-13T17:17:52.703371",
   "grade": "الصف الثالث الابتدائي",
   "studentTags": [],
   "paymentMode": "perSession",
