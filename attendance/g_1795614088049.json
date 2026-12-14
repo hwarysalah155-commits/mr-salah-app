@@ -1,16 +1,16 @@
 {
   "groupId": "g_1795614088049",
   "sessionDates": [
-    "11/11",
-    "15/11",
-    "18/11",
-    "22/11",
-    "25/11",
-    "29/11",
-    "02/12",
-    "06/12"
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
   ],
-  "scheduleAnchorDate": "2026-11-11",
+  "scheduleAnchorDate": null,
   "students": [
     {
       "id": "st_1795614118874",
@@ -19,14 +19,14 @@
       "grade": "",
       "joiningDate": "25/11/2026",
       "sessions": [
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        2
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ],
       "paid": false,
       "payment": 0.0,
@@ -52,14 +52,14 @@
       "grade": "",
       "joiningDate": "25/11/2026",
       "sessions": [
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        2
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ],
       "paid": false,
       "payment": 0.0,
@@ -85,14 +85,14 @@
       "grade": "",
       "joiningDate": "25/11/2026",
       "sessions": [
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        2
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ],
       "paid": false,
       "payment": 0.0,
@@ -118,14 +118,14 @@
       "grade": "",
       "joiningDate": "25/11/2026",
       "sessions": [
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        2
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ],
       "paid": false,
       "payment": 0.0,
@@ -145,5 +145,5 @@
       "studentTags": []
     }
   ],
-  "_lastModified": "2026-12-07T17:13:26.112721"
+  "_lastModified": "2026-12-14T19:00:36.013418"
 }
