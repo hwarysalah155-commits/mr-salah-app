@@ -1,16 +1,16 @@
 {
   "groupId": "g_1775299207035",
   "sessionDates": [
-    "22/10",
-    "12/11",
-    "16/11",
-    "19/11",
-    "23/11",
-    "26/11",
-    "30/11",
-    "03/12"
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
   ],
-  "scheduleAnchorDate": "2026-11-09",
+  "scheduleAnchorDate": null,
   "students": [
     {
       "id": "st_1775299231527",
@@ -19,14 +19,14 @@
       "grade": "الصف الأول الإعدادي",
       "joiningDate": "04/04/2026",
       "sessions": [
-        1,
-        1,
-        1,
-        1,
-        1,
-        2,
-        1,
-        1
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ],
       "paid": false,
       "payment": 0.0,
@@ -52,14 +52,14 @@
       "grade": "الصف الثاني الإعدادي",
       "joiningDate": "04/04/2026",
       "sessions": [
-        1,
-        1,
-        1,
-        1,
-        1,
-        2,
-        1,
-        1
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ],
       "paid": false,
       "payment": 0.0,
@@ -79,5 +79,5 @@
       "studentTags": []
     }
   ],
-  "_lastModified": "2026-12-14T18:59:40.073980"
+  "_lastModified": "2026-12-14T18:59:43.466122"
 }
