@@ -4,6 +4,11 @@
   "phone": "",
   "parentName": "",
   "joiningDate": "27/06/2026",
+  "grade": "",
+  "paymentMode": "monthly",
+  "lessonFee": 20.0,
+  "monthlyFee": 200.0,
+  "studentTags": [],
   "months": [
     {
       "monthNumber": 1,
@@ -102,7 +107,7 @@
         1,
         1,
         2,
-        0,
+        1,
         0
       ],
       "sessionDates": [
@@ -112,8 +117,8 @@
         "25/11",
         "29/11",
         "02/12",
-        "06/12",
-        "09/12"
+        "13/12",
+        "16/12"
       ],
       "eval": {},
       "notes": [],
@@ -162,10 +167,5 @@
       ]
     }
   ],
-  "_lastModified": "2026-12-02T19:06:14.425956",
-  "grade": "",
-  "paymentMode": "monthly",
-  "lessonFee": 20.0,
-  "monthlyFee": 200.0,
-  "studentTags": []
+  "_lastModified": "2026-12-13T17:20:00.285677"
 }
