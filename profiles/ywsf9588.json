@@ -4,6 +4,11 @@
   "phone": "",
   "parentName": "محمد فتحي",
   "joiningDate": "05/05/2026",
+  "grade": "الصف السادس الابتدائي",
+  "paymentMode": "monthly",
+  "lessonFee": 20.0,
+  "monthlyFee": 700.0,
+  "studentTags": [],
   "months": [
     {
       "monthNumber": 1,
@@ -207,8 +212,8 @@
         2,
         1,
         1,
-        0,
-        0,
+        1,
+        1,
         0,
         0
       ],
@@ -246,10 +251,5 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-12-03T17:12:28.448833",
-  "grade": "الصف السادس الابتدائي",
-  "studentTags": [],
-  "paymentMode": "monthly",
-  "lessonFee": 20.0,
-  "monthlyFee": 700.0
+  "_lastModified": "2026-12-14T14:21:45.441674"
 }
