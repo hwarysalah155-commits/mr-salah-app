@@ -154,11 +154,11 @@
       "payments": [],
       "sessions": [
         1,
-        0,
-        0,
-        0,
-        0,
-        0,
+        2,
+        2,
+        2,
+        2,
+        2,
         0,
         0
       ],
@@ -178,7 +178,7 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-11-25T15:39:39.353458",
+  "_lastModified": "2026-12-13T17:17:53.249897",
   "grade": "",
   "paymentMode": "perSession",
   "lessonFee": 20.0,
