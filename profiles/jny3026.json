@@ -281,7 +281,7 @@
         2,
         2,
         2,
-        0,
+        2,
         0
       ],
       "sessionDates": [
@@ -300,7 +300,7 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-12-13T17:17:52.775275",
+  "_lastModified": "2026-12-15T16:03:12.353289",
   "grade": "الصف الرابع الابتدائي",
   "paymentMode": "perSession",
   "lessonFee": 20.0,
