@@ -367,7 +367,7 @@
         2,
         2,
         2,
-        0,
+        2,
         0
       ],
       "sessionDates": [
@@ -386,7 +386,7 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-12-13T17:17:52.810781",
+  "_lastModified": "2026-12-15T16:03:12.363608",
   "grade": "الصف الثالث الابتدائي",
   "paymentMode": "perSession",
   "lessonFee": 20.0,
