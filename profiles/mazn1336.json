@@ -114,14 +114,14 @@
         0
       ],
       "sessionDates": [
-        "24/12",
         null,
         null,
         null,
         null,
         null,
         null,
-        "21/12"
+        null,
+        null
       ],
       "eval": {},
       "notes": [],
@@ -129,5 +129,5 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-12-21T17:15:40.935750"
+  "_lastModified": "2026-12-21T17:15:55.693228"
 }
