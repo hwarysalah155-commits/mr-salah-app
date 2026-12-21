@@ -4,6 +4,11 @@
   "phone": "",
   "parentName": "معتز منصور",
   "joiningDate": "25/03/2026",
+  "grade": "الصف الرابع الابتدائي",
+  "paymentMode": "monthly",
+  "lessonFee": 20.0,
+  "monthlyFee": 0.1,
+  "studentTags": [],
   "months": [
     {
       "monthNumber": 1,
@@ -483,13 +488,13 @@
       "payments": [],
       "sessions": [
         1,
+        1,
+        1,
+        1,
+        1,
+        1,
         2,
-        2,
-        2,
-        2,
-        2,
-        0,
-        0
+        2
       ],
       "sessionDates": [
         "24/11",
@@ -507,10 +512,5 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-12-13T17:17:53.032640",
-  "grade": "الصف الرابع الابتدائي",
-  "paymentMode": "monthly",
-  "lessonFee": 20.0,
-  "monthlyFee": 0.1,
-  "studentTags": []
+  "_lastModified": "2026-12-20T19:55:10.545077"
 }
