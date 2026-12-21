@@ -121,20 +121,21 @@
     },
     {
       "monthNumber": 2,
+      "groupId": "g_1775568459317",
       "startDate": "14/12/2026",
       "endDate": null,
       "isClosed": false,
       "paid": false,
       "payment": 0.0,
-      "expectedPayment": 0.0,
+      "expectedPayment": 400.0,
       "paymentModeSnapshot": "monthly",
       "lessonFeeSnapshot": 20.0,
       "monthlyFeeSnapshot": 400.0,
       "sessionPayments": [],
       "payments": [],
       "sessions": [
-        0,
-        0,
+        2,
+        2,
         0,
         0,
         0,
@@ -143,14 +144,14 @@
         0
       ],
       "sessionDates": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        "17/12",
+        "21/12",
+        "24/12",
+        "28/12",
+        "31/12",
+        "04/01",
+        "07/01",
+        "11/01"
       ],
       "eval": {},
       "notes": [],
@@ -158,5 +159,5 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-12-14T18:59:05.078027"
+  "_lastModified": "2026-12-21T17:14:44.206961"
 }
