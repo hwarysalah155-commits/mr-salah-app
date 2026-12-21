@@ -4,6 +4,11 @@
   "phone": "",
   "parentName": "سامح فؤاد",
   "joiningDate": "25/03/2026",
+  "grade": "الصف الرابع الابتدائي",
+  "paymentMode": "monthly",
+  "lessonFee": 20.0,
+  "monthlyFee": 160.0,
+  "studentTags": [],
   "months": [
     {
       "monthNumber": 1,
@@ -489,7 +494,7 @@
         2,
         2,
         1,
-        0
+        2
       ],
       "sessionDates": [
         "24/11",
@@ -507,10 +512,5 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-12-15T16:03:29.505155",
-  "grade": "الصف الرابع الابتدائي",
-  "paymentMode": "monthly",
-  "lessonFee": 20.0,
-  "monthlyFee": 160.0,
-  "studentTags": []
+  "_lastModified": "2026-12-20T19:55:10.485895"
 }
