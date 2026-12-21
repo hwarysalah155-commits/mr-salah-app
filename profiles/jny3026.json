@@ -4,6 +4,11 @@
   "phone": "",
   "parentName": "",
   "joiningDate": "25/03/2026",
+  "grade": "الصف الرابع الابتدائي",
+  "paymentMode": "perSession",
+  "lessonFee": 20.0,
+  "monthlyFee": 160.0,
+  "studentTags": [],
   "months": [
     {
       "monthNumber": 1,
@@ -282,7 +287,7 @@
         2,
         2,
         2,
-        0
+        2
       ],
       "sessionDates": [
         "24/11",
@@ -300,10 +305,5 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-12-15T16:03:12.353289",
-  "grade": "الصف الرابع الابتدائي",
-  "paymentMode": "perSession",
-  "lessonFee": 20.0,
-  "monthlyFee": 160.0,
-  "studentTags": []
+  "_lastModified": "2026-12-20T19:55:10.391273"
 }
