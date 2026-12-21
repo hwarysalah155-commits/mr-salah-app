@@ -424,7 +424,7 @@
         1,
         1,
         1,
-        0
+        2
       ],
       "sessionDates": [
         "23/11",
@@ -460,7 +460,7 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-12-14T14:22:09.749157",
+  "_lastModified": "2026-12-20T19:55:11.316190",
   "grade": "",
   "studentTags": [],
   "paymentMode": "monthly",
