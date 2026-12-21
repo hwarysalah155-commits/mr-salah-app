@@ -383,8 +383,8 @@
         2,
         2,
         2,
-        0,
-        0
+        2,
+        2
       ],
       "sessionDates": [
         "24/11",
@@ -402,7 +402,7 @@
       "homeworks": []
     }
   ],
-  "_lastModified": "2026-12-13T17:17:53.222215",
+  "_lastModified": "2026-12-20T19:55:10.637914",
   "grade": "الصف الخامس الابتدائي",
   "paymentMode": "perSession",
   "lessonFee": 15.0,
